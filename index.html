@@ -2,271 +2,571 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Super Octubre Giveaway · Corvus Collectibles</title>
-<meta name="description" content="40 figuras Dragon Ball Stars. Cada compra lleva su boleto numerado. Sorteo 30 de octubre de 2026.">
-<meta name="theme-color" content="#0B0D16">
-<link rel="canonical" href="https://corvuscollectibles.com/">
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corvus Giveaway · Edición Dragon Ball Stars</title>
+<meta name="description" content="40 figuras Dragon Ball Stars en caja. Cada una trae su QR: escanéalo, desbloquea tu figura y entra al sorteo de un Broly S.H. Figuarts.">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Corvus Collectibles">
-<meta property="og:title" content="Super Octubre Giveaway">
-<meta property="og:description" content="40 figuras Dragon Ball Stars. Cada compra lleva su boleto numerado. Sorteo 30 de octubre.">
-<meta property="og:url" content="https://corvuscollectibles.com/">
+<meta property="og:title" content="Corvus Giveaway · Edición Dragon Ball Stars">
+<meta property="og:description" content="40 Dragon Ball Stars en caja. Escanea el QR de tu figura y desbloquéala en la colección.">
 <meta property="og:image" content="https://corvuscollectibles.com/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:url" content="https://corvuscollectibles.com/">
 <meta name="twitter:card" content="summary_large_image">
-
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B0D16'/%3E%3Ccircle cx='32' cy='30' r='17' fill='%23FF9416' opacity='.22'/%3E%3Ctext x='32' y='40' font-family='Helvetica,Arial' font-size='26' font-weight='bold' fill='%23FFD166' text-anchor='middle'%3EG%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#1D1C1F">
+<link rel="icon" type="image/png" href="icono-64.png">
+<link rel="apple-touch-icon" href="icono.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600&family=Chakra+Petch:wght@500;700&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-html,body{margin:0;padding:0}
-img{max-width:100%}
-[hidden]{display:none!important}
-:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{--bg:#1D1C1F;--panel:#252427;--line:rgba(255,255,255,.09);--y:#FFC400;--t:#FFFFFF;--m:#B5B0AA;--bar:12px;
+  --rojo:255,64,64;--verde:64,255,160}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background-color:var(--bg);color:var(--t);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(ellipse 75% 520px at 50% 240px,rgba(66,60,54,.6),transparent 75%),
+  linear-gradient(rgba(255,255,255,.028) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.028) 1px,transparent 1px);
+  background-size:auto,72px 72px,72px 72px}
+body::before{content:"";position:fixed;top:0;bottom:0;left:0;width:var(--bar);background:var(--y);z-index:40}
+body.lock{overflow:hidden}
+a{color:inherit}
+img{max-width:100%;display:block}
+button{font:inherit;color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px 0 calc(var(--bar) + 24px)}
+.k{color:var(--y)}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--m)}
+h1,h2,h3{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:1}
+h2{font-size:clamp(34px,5vw,52px);margin:12px 0 10px;line-height:1.04}
+.rule{width:64px;height:4px;background:var(--y);margin:18px 0 22px}
+.lead{color:var(--m);max-width:660px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;font:600 15px Inter,sans-serif;text-decoration:none;cursor:pointer;border:2px solid var(--y);background:var(--y);color:#111;transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn.out{background:transparent;color:var(--t);border-color:rgba(255,255,255,.7)}
+.btn.sm{min-height:38px;padding:0 16px;font-size:14px}
+.btn.verde{background:rgb(var(--verde));border-color:rgb(var(--verde));color:#06281a}
+.btn:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+section{padding:72px 0}
+.band{background:rgba(17,16,16,.86);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+header{padding:18px 0}
+.hdr{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.hdr img{height:58px;width:auto}
+.nav{display:flex;align-items:center;gap:22px;font-size:14px;font-weight:500}
+.nav a{text-decoration:none;color:var(--m)}
+.nav a:hover{color:var(--t)}
+.nav a.btn{color:#111}
+
+/* portada */
+.hero{padding:40px 0 56px}
+.hero h1{font-size:clamp(64px,11vw,138px);margin:14px 0 0}
+.hero p{font-size:18px;max-width:640px}
+.hero p + p{margin-top:8px;color:var(--m)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;align-items:center}
+.hand{font-family:Caveat,cursive;font-weight:600;color:var(--y);font-size:34px;line-height:1;display:inline-flex;align-items:center;gap:6px;transform:rotate(-4deg);margin-left:8px}
+
+/* progreso de la colección */
+.prog{margin-top:34px;max-width:640px;background:rgba(37,36,39,.92);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.prog-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.prog-top b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:30px;letter-spacing:.02em}
+.prog-top span{color:var(--m);font-size:14px}
+.barra{height:12px;border-radius:999px;background:#151416;border:1px solid rgba(255,255,255,.08);margin-top:10px;overflow:hidden}
+.barra i{display:block;height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,rgba(var(--verde),.65),rgb(var(--verde)));box-shadow:0 0 14px rgba(var(--verde),.7);transition:width .8s cubic-bezier(.2,.8,.2,1)}
+.prog p{font-size:14px;color:var(--m);margin-top:10px}
+
+/* colección */
+.cathead{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
+.filters{display:flex;gap:8px}
+.filters button{min-height:38px;padding:0 16px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:transparent;color:var(--t);font:600 14px Inter,sans-serif;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--t);color:#111;border-color:var(--t)}
+.coll{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:18px;margin-top:28px}
+.fig{position:relative;border:0;border-radius:16px;min-height:168px;padding:16px 16px 14px;text-align:left;cursor:pointer;overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease}
+.fig:hover{transform:translateY(-3px)}
+.fig .no{font-family:Anton,Impact,sans-serif;font-size:44px;line-height:1}
+.fig .no em{font-style:normal;font-family:Inter,sans-serif;font-size:11px;font-weight:700;letter-spacing:.16em;margin-right:5px;vertical-align:top;position:relative;top:6px}
+.fig .nm{font-weight:700;font-size:15px;line-height:1.3;margin-top:auto;padding-top:14px}
+.fig .ico{position:absolute;top:14px;right:14px;width:22px;height:22px}
+/* bloqueada: gris con sombras rojas */
+.fig.locked{background:linear-gradient(160deg,#3b3a3e 0%,#29282b 100%);color:#9b989f;
+  box-shadow:0 0 0 1px rgba(var(--rojo),.38),0 12px 26px rgba(150,10,10,.38),0 0 22px rgba(var(--rojo),.16)}
+.fig.locked::before{content:"";position:absolute;inset:auto -20% -60% -20%;height:90%;background:radial-gradient(ellipse at center,rgba(var(--rojo),.22),transparent 65%);pointer-events:none}
+.fig.locked .ico{color:rgb(var(--rojo));opacity:.85}
+.fig.locked .nm{color:#c2bfc6}
+/* desbloqueada: gris claro en degradado con sombras verdes, como si reflejara una luz */
+.fig.open{background:linear-gradient(155deg,#c9cdd1 0%,#8d9297 45%,#5b6066 100%);color:#0d1712;
+  box-shadow:0 0 0 1px rgba(var(--verde),.7),0 14px 30px rgba(10,170,95,.38),0 0 30px rgba(var(--verde),.38)}
+.fig.open::before{content:"";position:absolute;inset:auto -20% -55% -20%;height:85%;background:radial-gradient(ellipse at center,rgba(var(--verde),.35),transparent 65%);pointer-events:none}
+.fig.open::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:45%;background:linear-gradient(105deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-12deg);animation:brillo 3.6s ease-in-out infinite}
+.fig.open .ico{color:#0a6b3f}
+.fig.open .code{display:inline-block;margin-top:8px;font:700 11px Inter,sans-serif;letter-spacing:.12em;background:rgba(6,60,34,.85);color:rgb(var(--verde));border-radius:6px;padding:4px 7px;width:max-content}
+@keyframes brillo{0%,55%{left:-60%}100%{left:130%}}
+
+/* registro y bases */
+.codes{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.codes span{font:700 15px Inter,sans-serif;letter-spacing:.06em;background:#141315;border:1px solid rgba(255,196,0,.45);color:var(--y);border-radius:8px;padding:7px 11px}
+.empty{color:var(--m);margin-top:22px}
+.meta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:22px;color:var(--m);font-size:14px}
+.prizes{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px}
+.prize{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:26px}
+.chip{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;border:1px solid var(--y);color:var(--y);border-radius:999px;padding:5px 12px}
+.prize h3{font-size:clamp(34px,4vw,46px);margin:16px 0 10px}
+.prize p{color:var(--m)}
+.when{margin-top:18px;padding-top:14px;border-top:1px solid var(--line);font-weight:600}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}
+.step .n{font-family:Anton,Impact,sans-serif;color:var(--y);font-size:44px;line-height:1}
+.step h3{font-family:Inter,sans-serif;font-weight:700;text-transform:none;font-size:18px;letter-spacing:0;margin:12px 0 6px;line-height:1.3}
+.step p{color:var(--m);font-size:15px}
+.rules{margin-top:26px;columns:2;column-gap:44px}
+.rules li{break-inside:avoid;margin:0 0 14px 18px;color:#dcd8d3}
+.rules li::marker{color:var(--y)}
+footer{padding:44px 0 90px;border-top:1px solid var(--line);color:var(--m);font-size:14px}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+.foot img{height:46px;width:auto}
+.foot nav{display:flex;gap:18px;flex-wrap:wrap}
+.fine{margin-top:22px;font-size:12px;line-height:1.6;max-width:880px}
+.wa{position:fixed;right:16px;bottom:16px;z-index:45;display:none;width:56px;height:56px;border-radius:50%;background:var(--y);color:#111;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.45)}
+.wa svg{width:28px;height:28px}
+
+/* ventanas */
+.capa{position:fixed;inset:0;z-index:60;background:rgba(8,8,9,.9);display:flex;align-items:center;justify-content:center;padding:18px}
+.capa[hidden]{display:none}
+.vent{position:relative;width:min(460px,100%);max-height:92vh;overflow:auto;border-radius:20px;padding:26px;background:#1a191c;border:1px solid rgba(255,255,255,.12)}
+.vent.ok{box-shadow:0 0 0 1px rgba(var(--verde),.6),0 0 60px rgba(var(--verde),.25)}
+.vent.no{box-shadow:0 0 0 1px rgba(var(--rojo),.5),0 0 50px rgba(var(--rojo),.2)}
+.x{position:absolute;top:12px;right:12px;z-index:10;width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.2);background:#1a191c;cursor:pointer;font-size:20px;line-height:1}
+.ficha-no{font-family:Anton,Impact,sans-serif;font-size:96px;line-height:.95}
+.vent.ok .ficha-no{color:rgb(var(--verde));text-shadow:0 0 24px rgba(var(--verde),.5)}
+.vent.no .ficha-no{color:#8f8c93}
+.ficha-code{display:inline-block;font:700 13px Inter,sans-serif;letter-spacing:.14em;color:rgb(var(--verde));border:1px solid rgba(var(--verde),.6);border-radius:8px;padding:5px 9px;margin-top:6px}
+.ficha-nm{font-size:26px;font-weight:700;margin-top:10px;line-height:1.2}
+.ficha-txt{color:var(--m);margin-top:8px}
+.ficha-list{margin:16px 0 0 0;list-style:none;display:grid;gap:6px}
+.ficha-list li{font-size:14px;padding-left:22px;position:relative}
+.ficha-list li::before{content:"";position:absolute;left:4px;top:8px;width:8px;height:8px;border-radius:2px;background:rgb(var(--verde));box-shadow:0 0 8px rgba(var(--verde),.8)}
+.boleto{margin-top:18px;padding:14px 16px;border-radius:12px;background:#121113;border:1px dashed rgba(255,196,0,.5)}
+.boleto b{color:var(--y)}
+.vent .cta{margin-top:18px}
+
+/* animación de desbloqueo */
+.escena{perspective:1100px;width:min(280px,64vw,calc(42vh * .75));margin:40px auto 0}
+.carta{position:relative;width:100%;aspect-ratio:3/4;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.3,1.4,.4,1)}
+.carta.vuelta{transform:rotateY(180deg)}
+.cara{position:absolute;inset:0;border-radius:20px;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:20px;text-align:center}
+.cara.frente{background:linear-gradient(160deg,#3b3a3e,#232225);box-shadow:0 0 0 1px rgba(var(--rojo),.5),0 0 50px rgba(var(--rojo),.35)}
+.cara.atras{transform:rotateY(180deg);background:linear-gradient(155deg,#d3d7da,#8d9297 45%,#555a60);color:#0d1712;box-shadow:0 0 0 1px rgba(var(--verde),.8),0 0 70px rgba(var(--verde),.55)}
+.cara .big{font-family:Anton,Impact,sans-serif;font-size:84px;line-height:1}
+.cara.frente .big{color:#8f8c93}
+.candado{width:64px;height:64px;color:rgb(var(--rojo))}
+.candado .arco{transform-origin:70% 100%;transition:transform .4s ease}
+.carta.temblor .candado{animation:temblor .45s ease-in-out 2}
+.carta.abre .candado .arco{transform:rotate(-38deg) translateY(-6px)}
+@keyframes temblor{0%,100%{transform:rotate(0)}25%{transform:rotate(-12deg)}75%{transform:rotate(12deg)}}
+.chispas{position:absolute;inset:0;pointer-events:none}
+.chispas i{position:absolute;left:50%;top:50%;width:8px;height:8px;border-radius:50%;background:rgb(var(--verde));box-shadow:0 0 12px rgb(var(--verde));opacity:0}
+.chispas.on i{animation:chispa .9s ease-out forwards}
+@keyframes chispa{0%{opacity:1;transform:translate(-50%,-50%) scale(1)}100%{opacity:0;transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) scale(.3)}}
+.titulo-ok{font-family:Anton,Impact,sans-serif;font-size:34px;text-transform:uppercase;text-align:center;margin-top:18px;line-height:1.05}
+.titulo-ok span{color:rgb(var(--verde))}
+.sub-ok{text-align:center;color:var(--m);margin-top:6px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--t);color:#111;font-weight:600;border-radius:999px;padding:10px 18px;z-index:70;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+.img-hist{max-height:62vh;width:auto;margin:0 auto;border-radius:12px;border:1px solid rgba(255,255,255,.15)}
+
+@media (max-width:900px){.steps{grid-template-columns:1fr 1fr}.rules{columns:1}}
+@media (max-width:720px){
+  :root{--bar:8px}
+  .wrap{padding:0 18px 0 calc(var(--bar) + 16px)}
+  section{padding:52px 0}
+  .nav{display:none}
+  .hdr img{height:48px}
+  .hero{padding-top:24px}
+  .hero p{font-size:17px}
+  .eyebrow{letter-spacing:.14em}
+  .prizes,.steps{grid-template-columns:1fr}
+  .coll{grid-template-columns:1fr 1fr;gap:12px}
+  .fig{min-height:150px;padding:13px 13px 12px}
+  .fig .no{font-size:36px}
+  .fig .nm{font-size:14px}
+  .wa{display:flex}
+  .hand{font-size:30px}
+  .titulo-ok{font-size:28px}
+  .vent{padding:22px}
+  .ficha-no{font-size:80px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .fig.open::after{animation:none;display:none}
+  .carta{transition:none}
+  .chispas.on i,.carta.temblor .candado{animation:none}
+}
 </style>
 </head>
 <body>
-<style>
-/* Catalogo oscuro: rejilla de 40 fichas; la ficha del codigo recibido se enciende con retroiluminacion ambar */
-:root{
-  --void:#07080f; --panel:#10121d; --panel-2:#171a28; --line:#262a3d;
-  --ink:#eceef6; --ink-dim:#8b90a6; --ink-faint:#565b73;
-  --ki:#ff9416; --ki-hot:#ffd166; --ki-deep:#c23b0e;
-  --ok:#38d39f;
-  --fd:"Anton",Impact,"Arial Narrow Bold",sans-serif;
-  --fb:"Barlow",system-ui,-apple-system,sans-serif;
-  --fc:"Chakra Petch",ui-monospace,"SFMono-Regular",monospace;
-  color-scheme:dark;
-}
-*{box-sizing:border-box}
-body{margin:0;background:var(--void);color:var(--ink);font-family:var(--fb);
-  background-image:radial-gradient(1100px 620px at 50% -14%,rgba(255,148,22,.13),transparent 62%),
-                   radial-gradient(760px 420px at 88% 104%,rgba(194,59,14,.11),transparent 66%);
-  background-attachment:fixed}
-.wrap{max-width:1180px;margin:0 auto;padding-inline:20px;padding-block:34px 72px}
-
-header{text-align:center;margin-bottom:34px}
-.kicker{font-family:var(--fc);font-weight:700;font-size:.72rem;letter-spacing:.3em;
-  text-transform:uppercase;color:var(--ki);margin:0 0 12px}
-h1{font-family:var(--fd);font-weight:400;font-size:clamp(2.5rem,9vw,5.2rem);line-height:.92;
-  margin:0;text-wrap:balance;letter-spacing:.01em;
-  background:linear-gradient(176deg,#fff 6%,var(--ki-hot) 54%,var(--ki) 86%);
-  -webkit-background-clip:text;background-clip:text;color:transparent;
-  filter:drop-shadow(0 0 34px rgba(255,148,22,.26))}
-.sub{color:var(--ink-dim);margin:14px auto 0;max-width:46ch;font-size:1rem;line-height:1.55}
-
-/* buscador */
-.finder{margin:30px auto 0;max-width:430px;display:flex;gap:9px}
-.finder input{flex:1;min-width:0;background:var(--panel);border:1px solid var(--line);
-  color:var(--ink);font-family:var(--fc);font-weight:700;font-size:1.02rem;letter-spacing:.14em;
-  padding:13px 15px;border-radius:11px;text-transform:uppercase}
-.finder input::placeholder{color:var(--ink-faint);letter-spacing:.1em}
-.finder input:focus{outline:2px solid var(--ki);outline-offset:1px;border-color:transparent}
-.finder button{background:var(--ki);color:#1a0d02;border:0;border-radius:11px;
-  font-family:var(--fc);font-weight:700;font-size:.9rem;letter-spacing:.09em;
-  padding:0 20px;cursor:pointer;text-transform:uppercase}
-.finder button:hover{background:var(--ki-hot)}
-.finder button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
-.msg{min-height:1.3em;text-align:center;font-family:var(--fc);font-size:.82rem;
-  letter-spacing:.07em;color:var(--ink-faint);margin-top:11px;text-transform:uppercase}
-.msg.bad{color:#ff8780}
-
-/* ficha destacada */
-.hero{margin:36px 0 6px;border-radius:20px;padding:30px 26px;position:relative;overflow:hidden;
-  border:1px solid rgba(255,148,22,.42);
-  background:linear-gradient(145deg,rgba(255,148,22,.13),rgba(194,59,14,.05) 58%,transparent),var(--panel);
-  box-shadow:0 0 0 1px rgba(255,148,22,.14),0 0 70px -10px rgba(255,148,22,.4),inset 0 1px 0 rgba(255,209,102,.2)}
-.hero::before{content:"";position:absolute;inset:-46% -16% auto;height:150%;
-  background:radial-gradient(closest-side,rgba(255,148,22,.3),transparent 72%);pointer-events:none}
-.hero-in{position:relative;display:flex;flex-wrap:wrap;gap:22px;align-items:center;justify-content:space-between}
-.hero-code{font-family:var(--fc);font-weight:700;font-size:.78rem;letter-spacing:.3em;
-  color:var(--ki-hot);text-transform:uppercase}
-.hero-name{font-family:var(--fd);font-weight:400;font-size:clamp(2rem,6.4vw,3.5rem);
-  line-height:1;margin:9px 0 0;color:#fff;text-wrap:balance}
-.hero-meta{font-family:var(--fc);font-weight:500;color:var(--ink-dim);margin-top:11px;
-  font-size:.84rem;letter-spacing:.11em;font-variant-numeric:tabular-nums}
-.hero-badge{font-family:var(--fc);font-weight:700;font-size:.72rem;letter-spacing:.17em;
-  text-transform:uppercase;color:#1a0d02;background:var(--ki-hot);
-  padding:9px 15px;border-radius:999px;white-space:nowrap}
-
-/* rejilla */
-.bar{display:flex;flex-wrap:wrap;gap:12px;align-items:baseline;justify-content:space-between;
-  margin:48px 0 16px;padding-bottom:12px;border-bottom:1px solid var(--line)}
-.bar h2{font-family:var(--fd);font-weight:400;font-size:1.5rem;margin:0;letter-spacing:.02em}
-.bar .note{font-family:var(--fc);font-size:.74rem;letter-spacing:.13em;color:var(--ink-faint);text-transform:uppercase}
-.grid{display:grid;gap:11px;grid-template-columns:repeat(auto-fill,minmax(168px,1fr))}
-.card{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:13px;
-  padding:15px 14px 13px;min-width:0;transition:border-color .22s,transform .22s,filter .4s,opacity .4s}
-.card .code{font-family:var(--fc);font-weight:700;font-size:.73rem;letter-spacing:.21em;color:var(--ki)}
-.card .name{font-family:var(--fb);font-weight:600;font-size:1rem;line-height:1.22;margin:8px 0 0;
-  color:var(--ink);overflow-wrap:anywhere}
-.card .foot{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-top:12px;
-  padding-top:10px;border-top:1px solid var(--line)}
-.card .cc{font-family:var(--fc);font-size:.68rem;letter-spacing:.09em;color:var(--ink-faint)}
-.card .price{font-family:var(--fc);font-weight:700;font-size:.92rem;color:var(--ink-dim);
-  font-variant-numeric:tabular-nums}
-.card:hover{border-color:#39405c;transform:translateY(-2px)}
-
-body.focused .card{filter:grayscale(.85) brightness(.52);opacity:.46}
-body.focused .card.lit{filter:none;opacity:1}
-.card.lit{border-color:rgba(255,148,22,.6);background:linear-gradient(150deg,rgba(255,148,22,.15),transparent 62%),var(--panel-2);
-  box-shadow:0 0 0 1px rgba(255,148,22,.3),0 0 46px -4px rgba(255,148,22,.58),0 0 110px -22px rgba(255,148,22,.5);
-  animation:pulse 2.8s ease-in-out infinite}
-.card.lit .price,.card.lit .cc{color:var(--ki-hot)}
-.card.lit .name{color:#fff}
-@keyframes pulse{0%,100%{box-shadow:0 0 0 1px rgba(255,148,22,.3),0 0 46px -4px rgba(255,148,22,.58),0 0 110px -22px rgba(255,148,22,.5)}
-                 50%{box-shadow:0 0 0 1px rgba(255,148,22,.46),0 0 64px 0 rgba(255,148,22,.74),0 0 140px -18px rgba(255,148,22,.62)}}
-@media (prefers-reduced-motion:reduce){.card.lit{animation:none}.card{transition:none}}
-
-/* premios y reglas */
-.cols{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(252px,1fr));margin-top:16px}
-.box{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:20px 19px;min-width:0}
-.box.first{border-color:rgba(255,148,22,.38);
-  background:linear-gradient(150deg,rgba(255,148,22,.09),transparent 64%),var(--panel)}
-.box .tag{font-family:var(--fc);font-weight:700;font-size:.69rem;letter-spacing:.21em;
-  text-transform:uppercase;color:var(--ki)}
-.box h3{font-family:var(--fd);font-weight:400;font-size:1.65rem;margin:9px 0 0;line-height:1.08}
-.box p{color:var(--ink-dim);font-size:.92rem;line-height:1.58;margin:9px 0 0}
-ol.rules{counter-reset:s;list-style:none;padding:0;margin:14px 0 0}
-ol.rules li{counter-increment:s;position:relative;padding-left:36px;margin-bottom:13px;
-  color:var(--ink-dim);font-size:.93rem;line-height:1.55}
-ol.rules li::before{content:counter(s,decimal-leading-zero);position:absolute;left:0;top:1px;
-  font-family:var(--fc);font-weight:700;font-size:.74rem;color:var(--ki);letter-spacing:.06em}
-ol.rules b{color:var(--ink);font-weight:600}
-footer{margin-top:56px;padding-top:22px;border-top:1px solid var(--line);text-align:center}
-footer p{font-family:var(--fc);font-size:.72rem;letter-spacing:.15em;color:var(--ink-faint);
-  text-transform:uppercase;margin:0 0 7px}
-</style>
-
-<div class="wrap">
 <header>
-  <p class="kicker">Corvus Collectibles &middot; Octubre 2026</p>
-  <h1>Super Octubre<br>Giveaway</h1>
-  <p class="sub">40 figuras Dragon Ball Stars. Cada compra lleva su boleto numerado. Busca tu c&oacute;digo y se enciende tu figura.</p>
-  <form class="finder" id="f">
-    <input id="q" maxlength="5" autocomplete="off" spellcheck="false" placeholder="GWY01" aria-label="Tu c&oacute;digo de boleto">
-    <button type="submit">Buscar</button>
-  </form>
-  <p class="msg" id="m">Escribe tu c&oacute;digo o abre el enlace de tu boleto</p>
+  <div class="wrap hdr">
+    <a href="#inicio" aria-label="Corvus Collectibles, inicio"><img src="logo.png" alt="Corvus Collectibles" width="336" height="162"></a>
+    <nav class="nav" aria-label="Secciones">
+      <a href="#coleccion">La colección</a><a href="#premios">Premios</a><a href="#como">Cómo funciona</a><a href="#registro">Boletos</a><a href="#bases">Bases</a>
+      <a class="btn sm" id="waTop" href="#" target="_blank" rel="noopener">WhatsApp</a>
+    </nav>
+  </div>
 </header>
 
-<div id="hero"></div>
+<main id="inicio">
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Edición Dragon Ball Stars</div>
+      <h1>Corvus <span class="k">Giveaway</span></h1>
+      <div class="rule"></div>
+      <p>40 figuras Dragon Ball Stars en caja, y cada una trae su QR. Escanéalo y desbloqueas tu figura: su código, su ficha y tu boleto para el sorteo de un Broly S.H. Figuarts.</p>
+      <p>Las demás se quedan bloqueadas hasta que las consigas.</p>
+      <div class="cta">
+        <a class="btn" href="#coleccion">Ver la colección</a>
+        <a class="btn out" id="waHero" href="#" target="_blank" rel="noopener">Quiero una</a>
+        <span class="hand">desde 400 LPs</span>
+      </div>
+      <div class="prog" id="prog" aria-live="polite">
+        <div class="prog-top"><b id="progN">0 de 40</b><span id="progT">Tu colección</span></div>
+        <div class="barra"><i id="progBar"></i></div>
+        <p id="progP">Cuando compras una figura, escanea el QR que viene con ella y aparece aquí, desbloqueada.</p>
+      </div>
+    </div>
+  </section>
 
-<div class="bar"><h2>Las 40 figuras</h2><span class="note" id="cnt">40 piezas &middot; L600 a L1,000</span></div>
-<div class="grid" id="g"></div>
+  <section class="band" id="coleccion">
+    <div class="wrap">
+      <div class="cathead">
+        <div>
+          <div class="eyebrow">Toca una figura para ver su ficha</div>
+          <h2>La <span class="k">colección</span></h2>
+        </div>
+        <div class="filters" role="group" aria-label="Filtrar la colección">
+          <button type="button" data-f="todas" aria-pressed="true">Las 40</button>
+          <button type="button" data-f="mias" aria-pressed="false">Mis figuras</button>
+        </div>
+      </div>
+      <div class="coll" id="coll"></div>
+    </div>
+  </section>
 
-<div class="bar"><h2>Los premios</h2><span class="note">Sorteo 30 de octubre &middot; Live de Instagram</span></div>
-<div class="cols">
-  <div class="box first"><p class="tag">Primer lugar</p><h3>Broly SH Figuarts</h3>
-    <p>La pieza grande del sorteo. Se entrega en persona o se env&iacute;a por courier a cualquier parte del pa&iacute;s.</p></div>
-  <div class="box"><p class="tag">Segundo lugar</p><h3>Esferas del Drag&oacute;n</h3>
-    <p>El set completo. El ganador del primer lugar queda fuera del segundo sorteo con sus dos boletos.</p></div>
-</div>
+  <section id="premios">
+    <div class="wrap">
+      <div class="eyebrow">Dos sorteos, en vivo por Instagram</div>
+      <h2>Los <span class="k">premios</span></h2>
+      <div class="prizes">
+        <article class="prize">
+          <span class="chip">Premio mayor · para quien compra</span>
+          <h3>Broly <span class="k">S.H. Figuarts</span></h3>
+          <p>Cada figura desbloqueada es un boleto con su código (por ejemplo, DBS-017). Entran todos los boletos registrados.</p>
+          <div class="when"><span data-k="broly.dia"></span> · <span data-k="broly.hora"></span> · en vivo</div>
+        </article>
+        <article class="prize">
+          <span class="chip">Segundo premio · para quien nos sigue</span>
+          <h3>Esferas <span class="k">del Dragón</span></h3>
+          <p>El set completo. No tienes que comprar: sigue a <a data-ig href="#" target="_blank" rel="noopener"></a>, dale like a la publicación del sorteo y comenta tu personaje favorito de Dragon Ball etiquetando a un amigo.</p>
+          <div class="when"><span data-k="esferas.dia"></span> · <span data-k="esferas.hora"></span> · en vivo</div>
+        </article>
+      </div>
+    </div>
+  </section>
 
-<div class="bar"><h2>C&oacute;mo funciona</h2><span class="note">M&iacute;nimo 40 boletos &middot; M&aacute;ximo 80</span></div>
-<div class="box">
-<ol class="rules">
-  <li><b>Cada compra da un boleto f&iacute;sico.</b> Llega impreso con tu c&oacute;digo y el nombre de tu figura. Ese boleto es tu respaldo.</li>
-  <li><b>Pod&eacute;s ganar un boleto extra.</b> Coment&aacute; la publicaci&oacute;n o sub&iacute; una historia etiquetando la tienda. Uno de los dos, el que elijas primero.</li>
-  <li><b>El extra se marca con letra.</b> Si fue historia, <span style="font-family:var(--fc);color:var(--ki)">GWY00-H</span>. Si fue comentario, <span style="font-family:var(--fc);color:var(--ki)">GWY00-C</span>. Al asignarse uno, el otro queda inhabilitado.</li>
-  <li><b>M&aacute;ximo 2 boletos por compra.</b> Dos figuras, cuatro boletos. Sin l&iacute;mite de compras.</li>
-  <li><b>El sorteo es con c&oacute;digos, no con nombres.</b> En la ruleta van los c&oacute;digos. Al salir el ganador se revela el nombre del registro.</li>
-  <li><b>El ganador del Broly sale del segundo sorteo</b> con sus dos boletos, para que las Esferas lleguen a otra persona.</li>
-</ol>
-</div>
+  <section class="band" id="como">
+    <div class="wrap">
+      <div class="eyebrow">Para desbloquear y entrar al sorteo del Broly</div>
+      <h2>Cómo <span class="k">funciona</span></h2>
+      <div class="steps">
+        <div class="step"><div class="n">01</div><h3>Elige tu figura</h3><p>Las 40 tienen número. Pregunta por la tuya por WhatsApp.</p></div>
+        <div class="step"><div class="n">02</div><h3>Recíbela con su QR</h3><p>Entrega en Tegucigalpa o por courier a todo Honduras. El QR es único para tu figura.</p></div>
+        <div class="step"><div class="n">03</div><h3>Escanéalo</h3><p>Tu figura se desbloquea en la colección con su código DBS y su ficha, y queda guardada en tu teléfono.</p></div>
+        <div class="step"><div class="n">04</div><h3>Suma boletos</h3><p>Tu código es tu boleto. Ganas uno extra si reposteas tu figura en tu historia etiquetando a la tienda (-H) y otro si comentas tu código y tu personaje favorito en la publicación del sorteo (-C). Para los extra tienes que seguirnos en Instagram.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="registro">
+    <div class="wrap">
+      <div class="eyebrow">Registro oficial del sorteo del Broly</div>
+      <h2>Boletos <span class="k">en juego</span></h2>
+      <p class="lead">En la ruleta van los códigos, no los nombres. Si tu boleto no aparece todavía, escríbenos y lo revisamos.</p>
+      <div id="codes"></div>
+      <div class="meta"><span>Actualizado: <b data-k="actualizado"></b></span><button class="btn out sm" type="button" id="copy">Copiar lista</button></div>
+    </div>
+  </section>
+
+  <section class="band" id="bases">
+    <div class="wrap">
+      <div class="eyebrow">Léelas antes de participar</div>
+      <h2>Bases del <span class="k">sorteo</span></h2>
+      <ol class="rules">
+        <li>Organiza Corvus Collectibles, tienda de figuras de colección en Tegucigalpa, Honduras. La promoción va del 30 de diciembre de 2026 al 24 de enero de 2027. Participan personas mayores de 18 años que vivan en Honduras.</li>
+        <li><b>Sorteo del Broly S.H. Figuarts:</b> <span data-k="broly.dia"></span>, <span data-k="broly.hora"></span>, en vivo por Instagram. Entran los boletos registrados hasta <span data-k="broly.corte"></span>. Si las 40 figuras encuentran dueño antes, el sorteo se adelanta y lo avisamos con al menos dos días.</li>
+        <li>Cada una de las 40 figuras da un boleto con su código (por ejemplo, DBS-017). Se suman dos extras por figura: -H por repostear la figura en una historia etiquetando a la tienda y -C por comentar el código y tu personaje favorito en la publicación del sorteo. Para los extras hay que seguir a la tienda en Instagram; el boleto de la compra vale siempre. Máximo tres boletos por figura; no hay límite de figuras.</li>
+        <li>El boleto queda registrado cuando la figura está pagada. Si una compra se cancela, su boleto sale del registro.</li>
+        <li><b>Sorteo de las Esferas del Dragón:</b> <span data-k="esferas.dia"></span>, <span data-k="esferas.hora"></span>, en vivo por Instagram. No hace falta comprar. Hay que seguir a la tienda, darle like a la publicación del sorteo y comentar tu personaje favorito de Dragon Ball etiquetando a un amigo. Cada comentario con un amigo distinto es una participación, hasta cinco por persona. Se reciben hasta el <span data-k="esferas.cierre"></span></li>
+        <li>Los dos sorteos se hacen en vivo con una ruleta pública: la de códigos para el Broly y una de comentarios para las Esferas.</li>
+        <li>Al ganador le escribimos solo desde la cuenta oficial de la tienda. Tiene 72 horas para responder; si no responde, se sortea de nuevo en vivo.</li>
+        <li><b>Nunca te vamos a pedir pagos, depósitos ni datos bancarios para entregarte un premio.</b> Si alguien lo hace en nuestro nombre, no es la tienda.</li>
+        <li>El premio se entrega en Tegucigalpa o se envía por courier a cualquier parte del país, sin costo para el ganador. No se cambia por dinero.</li>
+        <li>Esta promoción no está patrocinada, avalada ni administrada por Instagram ni por Meta, ni está asociada a ellas. Al participar liberas a Instagram de toda responsabilidad. Dragon Ball y Dragon Stars son marcas de sus dueños: este sorteo es solo de Corvus Collectibles, y no lo organizan ni lo avalan Bandai ni Toei Animation.</li>
+      </ol>
+    </div>
+  </section>
+</main>
 
 <footer>
-  <p>Corvus Collectibles &middot; Tegucigalpa</p>
-  <p style="color:var(--ink-faint);letter-spacing:.06em;text-transform:none;font-family:var(--fb)">
-    Esta p&aacute;gina muestra tu figura, no reemplaza tu boleto f&iacute;sico ni el registro oficial.</p>
+  <div class="wrap">
+    <div class="foot">
+      <img src="logo.png" alt="Corvus Collectibles" width="336" height="162">
+      <nav aria-label="Contacto"><a id="waFoot" href="#" target="_blank" rel="noopener">WhatsApp</a><a data-ig href="#" target="_blank" rel="noopener"></a><span>Tegucigalpa, Honduras</span></nav>
+    </div>
+    <p class="fine">Dragon Ball, Dragon Stars y S.H. Figuarts son marcas de sus respectivos dueños. Corvus Collectibles es una tienda independiente y no está afiliada a ellos. Las fichas describen lo que trae la línea de fábrica. Tu colección se guarda en este teléfono: si cambias de teléfono, vuelve a escanear el QR de tu figura. © Corvus Collectibles.</p>
+  </div>
 </footer>
+
+<a class="wa" id="waFloat" href="#" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>
+</a>
+
+<div class="capa" id="capa" hidden role="dialog" aria-modal="true" aria-labelledby="ventT">
+  <div class="vent" id="vent"><button class="x" type="button" id="cerrar" aria-label="Cerrar">×</button><div id="ventC"></div></div>
 </div>
+<div class="toast" id="toast" role="status"></div>
 
 <script>
-const F=[
-{g:"GWY01",c:"CC-0250",n:"Krillin",p:600},
-{g:"GWY02",c:"CC-0251",n:"Vegeta Blue",p:700},
-{g:"GWY03",c:"CC-0252",n:"Goku Blue",p:700},
-{g:"GWY04",c:"CC-0253",n:"Vegeta Super",p:700},
-{g:"GWY05",c:"CC-0254",n:"Beerus",p:700},
-{g:"GWY06",c:"CC-0255",n:"Picolo Cape",p:700},
-{g:"GWY07",c:"CC-0256",n:"Mutenroshi",p:800},
-{g:"GWY08",c:"CC-0257",n:"SJ Cabba",p:700},
-{g:"GWY09",c:"CC-0258",n:"Vegeta Base",p:600},
-{g:"GWY10",c:"CC-0259",n:"Bardock",p:900},
-{g:"GWY11",c:"CC-0260",n:"SJ Gogeta",p:900},
-{g:"GWY12",c:"CC-0261",n:"Gotenks SSJ3",p:900},
-{g:"GWY13",c:"CC-0262",n:"Cell Final",p:1000},
-{g:"GWY14",c:"CC-0263",n:"Android 18",p:900},
-{g:"GWY15",c:"CC-0264",n:"Goku UI",p:900},
-{g:"GWY16",c:"CC-0265",n:"Goku UI Sign",p:900},
-{g:"GWY17",c:"CC-0266",n:"Majin Buu Kid",p:900},
-{g:"GWY18",c:"CC-0267",n:"Android 17",p:900},
-{g:"GWY19",c:"CC-0268",n:"Janemba",p:900},
-{g:"GWY20",c:"CC-0269",n:"Vegito SJ",p:900},
-{g:"GWY21",c:"CC-0270",n:"Gogeta SJ4",p:900},
-{g:"GWY22",c:"CC-0271",n:"Vegito",p:900},
-{g:"GWY23",c:"CC-0272",n:"Goku SJ3",p:800},
-{g:"GWY24",c:"CC-0273",n:"Broly Base",p:900},
-{g:"GWY25",c:"CC-0274",n:"Broly SJ Super",p:900},
-{g:"GWY26",c:"CC-0275",n:"Goku Black",p:800},
-{g:"GWY27",c:"CC-0276",n:"Future Trunks",p:800},
-{g:"GWY28",c:"CC-0277",n:"Hit",p:700},
-{g:"GWY29",c:"CC-0278",n:"Gogeta",p:800},
-{g:"GWY30",c:"CC-0279",n:"Super Saiyan Goku",p:800},
-{g:"GWY31",c:"CC-0280",n:"Cooler",p:800},
-{g:"GWY32",c:"CC-0281",n:"Gogeta Blue",p:800},
-{g:"GWY33",c:"CC-0282",n:"Gohan SJ2",p:900},
-{g:"GWY34",c:"CC-0283",n:"Goku Black Rose",p:800},
-{g:"GWY35",c:"CC-0284",n:"Mystic Gohan",p:800},
-{g:"GWY36",c:"CC-0285",n:"Goku SJ4",p:800},
-{g:"GWY37",c:"CC-0286",n:"Vegeta SJ4",p:800},
-{g:"GWY38",c:"CC-0287",n:"Gohan SJ",p:800},
-{g:"GWY39",c:"CC-0288",n:"Gohan SJ Adult",p:800},
-{g:"GWY40",c:"CC-0289",n:"Super Baby 2",p:900},
-];
-const g=document.getElementById("g"),hero=document.getElementById("hero"),
-      m=document.getElementById("m"),q=document.getElementById("q");
-const money=n=>"L"+n.toLocaleString("en-US");
-g.innerHTML=F.map(x=>`<article class="card" id="c-${x.g}">
-  <div class="code">${x.g}</div>
-  <p class="name">${x.n}</p>
-  <div class="foot"><span class="cc">${x.c}</span><span class="price">${money(x.p)}</span></div>
-</article>`).join("");
+(function () {
+  var s = document.createElement('script');
+  s.src = 'registro.js?t=' + Date.now();
+  s.onload = function () { iniciar(); };
+  s.onerror = function () { document.getElementById('coll').innerHTML = '<p class="empty">No se pudo cargar la colección. Recarga la página.</p>'; };
+  document.head.appendChild(s);
+})();
 
-function clean(s){const t=(s||"").toUpperCase().replace(/[^A-Z0-9]/g,"");const m=t.match(/^(?:GWY?)?0*(\d{1,2})([CH])?$/);return m?"GWY"+String(m[1]).padStart(2,"0"):""}
-function show(code,typed){
-  document.querySelectorAll(".card.lit").forEach(e=>e.classList.remove("lit"));
-  const hit=F.find(x=>x.g===code);
-  if(!hit){
-    document.body.classList.remove("focused"); hero.innerHTML="";
-    if(typed){m.textContent="Ese c\u00f3digo no est\u00e1 en la lista"; m.classList.add("bad");}
-    else{m.textContent="Escribe tu c\u00f3digo o abre el enlace de tu boleto"; m.classList.remove("bad");}
-    return false;
+/* SHA-256 de respaldo, para cuando el navegador no da crypto.subtle */
+function sha256Js(ascii) {
+  function rr(v, a) { return (v >>> a) | (v << (32 - a)); }
+  var mw = Math.pow(2, 32), i, j, out = '', words = [], bitLen = ascii.length * 8, hash = [], k = [], pc = 0, comp = {};
+  for (var c = 2; pc < 64; c++) { if (!comp[c]) { for (i = 0; i < 313; i += c) comp[i] = c; hash[pc] = (Math.pow(c, .5) * mw) | 0; k[pc++] = (Math.pow(c, 1 / 3) * mw) | 0; } }
+  ascii += '\x80'; while (ascii.length % 64 - 56) ascii += '\x00';
+  for (i = 0; i < ascii.length; i++) { j = ascii.charCodeAt(i); if (j >> 8) return ''; words[i >> 2] |= j << ((3 - i) % 4) * 8; }
+  words[words.length] = ((bitLen / mw) | 0); words[words.length] = bitLen;
+  for (j = 0; j < words.length;) {
+    var w = words.slice(j, j += 16), old = hash; hash = hash.slice(0, 8);
+    for (i = 0; i < 64; i++) {
+      var w15 = w[i - 15], w2 = w[i - 2], a = hash[0], e = hash[4];
+      var t1 = hash[7] + (rr(e, 6) ^ rr(e, 11) ^ rr(e, 25)) + ((e & hash[5]) ^ ((~e) & hash[6])) + k[i] +
+        (w[i] = (i < 16) ? w[i] : (w[i - 16] + (rr(w15, 7) ^ rr(w15, 18) ^ (w15 >>> 3)) + w[i - 7] + (rr(w2, 17) ^ rr(w2, 19) ^ (w2 >>> 10))) | 0);
+      var t2 = (rr(a, 2) ^ rr(a, 13) ^ rr(a, 22)) + ((a & hash[1]) ^ (a & hash[2]) ^ (hash[1] & hash[2]));
+      hash = [(t1 + t2) | 0].concat(hash); hash[4] = (hash[4] + t1) | 0;
+    }
+    for (i = 0; i < 8; i++) hash[i] = (hash[i] + old[i]) | 0;
   }
-  document.body.classList.add("focused");
-  document.getElementById("c-"+hit.g).classList.add("lit");
-  hero.innerHTML=`<div class="hero"><div class="hero-in"><div>
-      <div class="hero-code">Boleto ${hit.g}</div>
-      <h2 class="hero-name">${hit.n}</h2>
-      <div class="hero-meta">${hit.c} &nbsp;&middot;&nbsp; ${money(hit.p)} &nbsp;&middot;&nbsp; Dragon Ball Stars</div>
-    </div><span class="hero-badge">Tu figura</span></div></div>`;
-  m.textContent="Boleto "+hit.g+" \u2014 "+hit.n; m.classList.remove("bad");
-  q.value=hit.g;
-  return true;
+  for (i = 0; i < 8; i++) for (j = 3; j + 1; j--) { var b = (hash[i] >> (j * 8)) & 255; out += ((b < 16) ? 0 : '') + b.toString(16); }
+  return out;
 }
-function fromHash(){const c=clean(location.hash.slice(1)); if(c) show(c,false); else show("",false);}
-document.getElementById("f").addEventListener("submit",e=>{
-  e.preventDefault(); const c=clean(q.value);
-  if(show(c,true)){ history.replaceState(null,"","#"+c);
-    document.getElementById("c-"+c).scrollIntoView({behavior:"smooth",block:"center"}); }
-});
-addEventListener("hashchange",fromHash);
-fromHash();
+function sha256(texto) {
+  if (window.crypto && crypto.subtle && window.TextEncoder) {
+    return crypto.subtle.digest('SHA-256', new TextEncoder().encode(texto)).then(function (buf) {
+      return Array.prototype.map.call(new Uint8Array(buf), function (b) { return ('0' + b.toString(16)).slice(-2); }).join('');
+    }).catch(function () { return sha256Js(texto); });
+  }
+  return Promise.resolve(sha256Js(texto));
+}
+
+function iniciar() {
+  var C = window.CAMPANA, $ = function (id) { return document.getElementById(id); };
+  var pad = function (n) { return String(parseInt(n, 10)).padStart(3, '0'); };
+  var FIG = (window.FIGURAS || []).map(function (f) { return { n: pad(f[0]), nombre: f[1], txt: f[2], h: f[3] }; });
+  var POR = {}; FIG.forEach(function (f) { POR[f.n] = f; });
+  var VEND = {}; (window.VENDIDAS || []).forEach(function (n) { var m = String(n).match(/(\d{1,3})\s*$/); if (m && POR[pad(m[1])]) VEND[pad(m[1])] = true; });
+  var EXT = {};
+  (window.EXTRAS || []).forEach(function (c) {
+    var m = String(c).toUpperCase().match(/^(?:DBS-?)?0*(\d{1,3})-?([HC])$/);
+    if (m && VEND[pad(m[1])]) EXT['DBS-' + pad(m[1]) + '-' + m[2]] = true;
+    else if (window.console) console.warn('Extra ignorado (la figura no está en VENDIDAS o el código no sirve):', c);
+  });
+  var ig = '@' + C.instagram, igUrl = 'https://instagram.com/' + C.instagram;
+  var wa = function (t) { return 'https://wa.me/' + C.whatsapp + '?text=' + encodeURIComponent(t); };
+  var esc = function (t) { return String(t).replace(/[&<>"]/g, function (m) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m]; }); };
+  var codigo = function (n) { return 'DBS-' + n; };
+
+  document.querySelectorAll('[data-k]').forEach(function (el) {
+    var v = el.getAttribute('data-k').split('.').reduce(function (o, k) { return o && o[k]; }, C);
+    if (v) el.textContent = v;
+  });
+  document.querySelectorAll('[data-ig]').forEach(function (a) { a.href = igUrl; a.textContent = ig; });
+  ['waTop', 'waFoot', 'waFloat', 'waHero'].forEach(function (id) { $(id).href = wa('Hola, vi el ' + C.nombre + ' y quiero una figura.'); });
+
+  /* colección guardada en el teléfono: se vuelve a comprobar cada vez */
+  var CLAVE = 'corvus-las40', abiertas = {}, llaves = {};
+  function leerGuardadas() { try { return JSON.parse(localStorage.getItem(CLAVE) || '[]') || []; } catch (e) { return []; } }
+  function guardar() { try { localStorage.setItem(CLAVE, JSON.stringify(Object.keys(llaves).map(function (n) { return llaves[n]; }))); } catch (e) {} }
+  function comprobar(llave) {
+    var m = String(llave || '').toUpperCase().replace(/\s+/g, '').match(/^DBS-(\d{3})-([2-9A-HJ-NP-Z]{8})$/);
+    if (!m || !POR[m[1]]) return Promise.resolve(null);
+    return sha256('DBS-' + m[1] + '-' + m[2]).then(function (h) { return h === POR[m[1]].h ? m[1] : null; });
+  }
+
+  var filtro = 'todas';
+  var candado = '<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>';
+  var abierto = '<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 7.6-1.8"/></svg>';
+  function pintar() {
+    var lista = FIG.filter(function (f) { return filtro === 'todas' || abiertas[f.n]; });
+    $('coll').innerHTML = lista.map(function (f) {
+      var a = abiertas[f.n];
+      return '<button type="button" class="fig ' + (a ? 'open' : 'locked') + '" data-n="' + f.n + '" aria-label="' + f.n + ' ' + esc(f.nombre) + (a ? ', desbloqueada' : ', bloqueada') + '">' +
+        (a ? abierto : candado) + '<div class="no"><em>Nº</em>' + f.n + '</div>' + (a ? '<span class="code">' + codigo(f.n) + '</span>' : '') +
+        '<div class="nm">' + esc(f.nombre) + '</div></button>';
+    }).join('') || '<p class="empty">Todavía no tienes figuras desbloqueadas. Escanea el QR que viene con tu figura.</p>';
+    var n = Object.keys(abiertas).length;
+    $('progN').textContent = n + ' de ' + FIG.length;
+    $('progBar').style.width = (100 * n / FIG.length) + '%';
+    $('progT').textContent = n ? 'Tu colección' : 'Tu colección está vacía';
+    $('progP').textContent = n ? (n === FIG.length ? '¡Las tienes todas!' : 'Te faltan ' + (FIG.length - n) + '. Cada una que consigas se desbloquea con su QR.')
+      : 'Cuando compras una figura, escanea el QR que viene con ella y aparece aquí, desbloqueada.';
+  }
+  $('coll').addEventListener('click', function (e) { var b = e.target.closest('.fig'); if (b) ficha(b.getAttribute('data-n')); });
+  document.querySelectorAll('.filters button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      filtro = b.getAttribute('data-f');
+      document.querySelectorAll('.filters button').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+      pintar();
+    });
+  });
+
+  /* ventanas */
+  var antes = null;
+  function abrir(html, clase) {
+    antes = document.activeElement; $('vent').className = 'vent ' + (clase || ''); $('ventC').innerHTML = html;
+    $('capa').hidden = false; document.body.classList.add('lock'); $('cerrar').focus();
+  }
+  function cerrar() { $('capa').hidden = true; document.body.classList.remove('lock'); if (antes && antes.focus) antes.focus(); }
+  $('cerrar').addEventListener('click', cerrar);
+  $('capa').addEventListener('click', function (e) { if (e.target === $('capa')) cerrar(); });
+  addEventListener('keydown', function (e) { if (e.key === 'Escape' && !$('capa').hidden) cerrar(); });
+
+  function ficha(n) {
+    var f = POR[n]; if (!f) return;
+    if (!abiertas[n]) {
+      abrir('<div class="ficha-no" id="ventT">' + n + '</div><div class="ficha-nm">' + esc(f.nombre) + '</div>' +
+        '<p class="ficha-txt">Bloqueada. Se desbloquea con el QR que viene con esta figura.</p>' +
+        (VEND[n] ? '<p class="ficha-txt">Esta ya tiene dueño.</p>' :
+          '<div class="cta"><a class="btn sm" target="_blank" rel="noopener" href="' + wa('Hola, me interesa la ' + codigo(n) + ' ' + f.nombre + ' del ' + C.nombre + '.') + '">Preguntar por la ' + n + '</a></div>'), 'no');
+      return;
+    }
+    var extras = ['H', 'C'].filter(function (s) { return EXT[codigo(n) + '-' + s]; }).map(function (s) { return codigo(n) + '-' + s; });
+    abrir('<div class="ficha-no" id="ventT">' + n + '</div><span class="ficha-code">' + codigo(n) + '</span><div class="ficha-nm">' + esc(f.nombre) + '</div>' +
+      '<p class="ficha-txt">' + esc(f.txt) + '</p><ul class="ficha-list">' + C.ficha.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' +
+      '<div class="boleto">Tu boleto para el sorteo del Broly S.H. Figuarts: <b>' + codigo(n) + '</b>' + (extras.length ? ' y <b>' + extras.join('</b> y <b>') + '</b>' : '') +
+      '.<br><span style="color:var(--m);font-size:14px">' + esc(C.broly.dia) + ' · ' + esc(C.broly.hora) + ' · en vivo por Instagram.' +
+      (VEND[n] ? '' : ' Queda registrado cuando la tienda confirma el pago.') + '</span></div>' +
+      '<div class="cta"><button class="btn verde sm" type="button" id="hist">Guardar mi tarjeta</button><button class="btn out sm" type="button" id="comp">Compartir</button></div>', 'ok');
+    $('hist').addEventListener('click', function () { tarjeta(f); });
+    $('comp').addEventListener('click', function () {
+      var url = 'https://' + C.web + '/', txt = 'Desbloqueé la ' + codigo(n) + ' · ' + f.nombre + ' en el ' + C.nombre + '. ¿Cuántas tienes tú?';
+      if (navigator.share) navigator.share({ title: C.nombre, text: txt, url: url }).catch(function () {}); else copiar(txt + ' ' + url, 'Texto copiado');
+    });
+  }
+
+  /* desbloqueo con animación */
+  function desbloquear(n) {
+    var f = POR[n], chis = '';
+    for (var i = 0; i < 18; i++) { var ang = i / 18 * Math.PI * 2, d = 110 + (i % 3) * 30; chis += '<i style="--dx:' + Math.round(Math.cos(ang) * d) + 'px;--dy:' + Math.round(Math.sin(ang) * d) + 'px"></i>'; }
+    abrir('<div class="escena"><div class="carta" id="carta">' +
+      '<div class="cara frente"><svg class="candado" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path class="arco" d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>' +
+      '<div class="big">' + n + '</div><div style="font-weight:700;color:#c2bfc6">' + esc(f.nombre) + '</div></div>' +
+      '<div class="cara atras"><div class="big">' + n + '</div><span class="ficha-code" style="color:#063d24;border-color:#0a6b3f">' + codigo(n) + '</span><div style="font-weight:800;font-size:18px">' + esc(f.nombre) + '</div></div>' +
+      '<div class="chispas" id="chis">' + chis + '</div></div></div>' +
+      '<div class="titulo-ok" id="ventT">Desbloqueando…</div><p class="sub-ok" id="subOk">&nbsp;</p><div class="cta" style="justify-content:center;visibility:hidden" id="ctaOk">' +
+      '<button class="btn verde sm" type="button" id="verFicha">Ver mi ficha</button><button class="btn out sm" type="button" id="verColl">Ver mi colección</button></div>', 'ok');
+    var carta = $('carta'), quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    setTimeout(function () { carta.classList.add('temblor'); }, quieto ? 0 : 350);
+    setTimeout(function () { carta.classList.add('abre'); }, quieto ? 0 : 1250);
+    setTimeout(function () {
+      carta.classList.add('vuelta'); $('chis').classList.add('on');
+      $('ventT').innerHTML = '¡Desbloqueaste la <span>' + codigo(n) + '</span>!';
+      $('subOk').textContent = f.nombre + ' ya está en tu colección.';
+      $('ctaOk').style.visibility = 'visible'; $('verFicha').focus();
+    }, quieto ? 0 : 1650);
+    $('verFicha').addEventListener('click', function () { ficha(n); });
+    $('verColl').addEventListener('click', function () { cerrar(); $('coleccion').scrollIntoView({ behavior: 'smooth' }); });
+  }
+
+  /* entrada por QR: #DBS-017-XXXXXXXX */
+  function desdeHash() {
+    var h = decodeURIComponent(location.hash.slice(1)).toUpperCase();
+    if (/^DBS-\d{3}-/.test(h)) {
+      comprobar(h).then(function (n) {
+        history.replaceState(null, '', location.pathname + location.search + (n ? '#' + codigo(n) : ''));
+        if (!n) { abrir('<div class="ficha-no" id="ventT">?</div><div class="ficha-nm">Este QR no es válido</div><p class="ficha-txt">Revisa que sea el QR que vino con tu figura. Si el problema sigue, escríbenos.</p>' +
+          '<div class="cta"><a class="btn sm" target="_blank" rel="noopener" href="' + wa('Hola, mi QR del ' + C.nombre + ' no funciona.') + '">Escribir por WhatsApp</a></div>', 'no'); return; }
+        var nueva = !abiertas[n]; abiertas[n] = true; llaves[n] = h; guardar(); pintar();
+        if (nueva) desbloquear(n); else ficha(n);
+      });
+    } else if (/^DBS-\d{3}$/.test(h)) { ficha(h.slice(4)); }
+  }
+
+  /* registro de boletos */
+  var lista = [];
+  FIG.forEach(function (f) { if (VEND[f.n]) { lista.push(codigo(f.n)); ['H', 'C'].forEach(function (s) { if (EXT[codigo(f.n) + '-' + s]) lista.push(codigo(f.n) + '-' + s); }); } });
+  $('codes').innerHTML = lista.length ? '<div class="codes">' + lista.map(function (c) { return '<span>' + c + '</span>'; }).join('') + '</div>'
+    : '<p class="empty">Todavía no hay boletos registrados.</p>';
+  $('copy').addEventListener('click', function () { if (!lista.length) { aviso('Todavía no hay boletos'); return; } copiar(lista.join('\n'), 'Lista copiada'); });
+
+  /* tarjeta para historia (1080 × 1920) */
+  function tarjeta(f) {
+    var fuentes = ['400px Anton', '700 80px Inter', '600 40px Inter', '500 40px Inter', '600 90px Caveat'].map(function (x) { return document.fonts ? document.fonts.load(x) : null; });
+    Promise.all(fuentes).catch(function () {}).then(function () {
+      var img = new Image(); img.onload = function () { dibujar(img); }; img.onerror = function () { dibujar(null); }; img.src = 'logo.png';
+    });
+    function dibujar(logo) {
+      var W = 1080, H = 1920, cv = document.createElement('canvas'); cv.width = W; cv.height = H; var x = cv.getContext('2d');
+      x.fillStyle = '#1D1C1F'; x.fillRect(0, 0, W, H);
+      var g = x.createRadialGradient(560, 980, 60, 560, 980, 900); g.addColorStop(0, 'rgba(64,255,160,.28)'); g.addColorStop(1, 'rgba(29,28,31,0)');
+      x.fillStyle = g; x.fillRect(0, 0, W, H);
+      x.fillStyle = 'rgba(255,255,255,.035)'; for (var i = 72; i < W; i += 72) x.fillRect(i, 0, 2, H); for (var j = 72; j < H; j += 72) x.fillRect(0, j, W, 2);
+      x.fillStyle = '#FFC400'; x.fillRect(0, 0, 40, H);
+      if (logo) x.drawImage(logo, 110, 110, 420, 420 * logo.height / logo.width);
+      x.font = '92px Anton, Impact, sans-serif'; x.fillStyle = '#FFFFFF'; x.fillText('CORVUS ', 110, 490);
+      x.fillStyle = '#FFC400'; x.fillText('GIVEAWAY', 110 + x.measureText('CORVUS ').width, 490);
+      x.font = '600 36px Inter, sans-serif'; x.fillStyle = '#B5B0AA'; x.fillText(C.edicion, 112, 550);
+      var cx = 110, cy = 600, cw = 860, ch = 860;
+      var cg = x.createLinearGradient(cx, cy, cx + cw, cy + ch); cg.addColorStop(0, '#d3d7da'); cg.addColorStop(.45, '#8d9297'); cg.addColorStop(1, '#555a60');
+      x.save(); x.shadowColor = 'rgba(64,255,160,.75)'; x.shadowBlur = 90; x.fillStyle = cg; redondo(x, cx, cy, cw, ch, 44); x.fill(); x.restore();
+      x.strokeStyle = 'rgba(64,255,160,.9)'; x.lineWidth = 4; redondo(x, cx, cy, cw, ch, 44); x.stroke();
+      x.fillStyle = '#063d24'; x.font = '700 40px Inter, sans-serif'; if ('letterSpacing' in x) x.letterSpacing = '8px';
+      x.fillText('DESBLOQUEADA', cx + 60, cy + 100); if ('letterSpacing' in x) x.letterSpacing = '0px';
+      x.fillStyle = '#0d1712'; x.font = '330px Anton, Impact, sans-serif'; x.fillText(f.n, cx + 50, cy + 450);
+      x.fillStyle = 'rgba(6,61,36,.9)'; redondo(x, cx + 60, cy + 500, 300, 74, 14); x.fill();
+      x.fillStyle = '#40FFA0'; x.font = '700 40px Inter, sans-serif'; x.fillText(codigo(f.n), cx + 86, cy + 552);
+      x.fillStyle = '#0d1712'; x.font = '800 66px Inter, sans-serif'; var y = cy + 680;
+      partir(x, f.nombre, cw - 120).forEach(function (l) { x.fillText(l, cx + 60, y); y += 78; });
+      x.save(); x.translate(1000, 590); x.rotate(-0.07); x.font = '600 80px Caveat, cursive'; x.fillStyle = '#FFC400'; x.textAlign = 'right'; x.fillText('ya es mía', 0, 0); x.restore(); x.textAlign = 'left';
+      x.font = '700 50px Inter, sans-serif'; x.fillStyle = '#FFFFFF'; x.fillText('Mi boleto para el sorteo', 110, 1570);
+      x.fillText('del Broly S.H. Figuarts', 110, 1632);
+      var bw = 640, bh = 156, bx = W - bw, by = H - 230; x.fillStyle = '#FFC400'; x.beginPath();
+      x.moveTo(bx + 36, by); x.lineTo(bx + bw, by); x.lineTo(bx + bw, by + bh); x.lineTo(bx, by + bh); x.lineTo(bx, by + 36); x.quadraticCurveTo(bx, by, bx + 36, by); x.fill();
+      x.fillStyle = '#111010'; x.textAlign = 'center'; x.font = '700 44px Inter, sans-serif'; x.fillText(ig, bx + bw / 2, by + 70);
+      x.font = '500 30px Inter, sans-serif'; x.fillText(C.web, bx + bw / 2, by + 118); x.textAlign = 'left';
+      var url; try { url = cv.toDataURL('image/png'); } catch (e) { aviso('Tómale captura a tu ficha'); return; }
+      abrir('<p class="ficha-txt" id="ventT" style="margin:0 0 12px">Mantén presionada la imagen para guardarla, o toca Descargar. Súbela a tu historia y etiqueta a la tienda.</p>' +
+        '<img class="img-hist" alt="Tu tarjeta de ' + esc(f.nombre) + '" src="' + url + '"><div class="cta" style="justify-content:center"><a class="btn verde sm" download="' + codigo(f.n) + '.png" href="' + url + '">Descargar</a></div>', 'ok');
+    }
+  }
+  function redondo(x, a, b, w, h, r) { x.beginPath(); x.moveTo(a + r, b); x.arcTo(a + w, b, a + w, b + h, r); x.arcTo(a + w, b + h, a, b + h, r); x.arcTo(a, b + h, a, b, r); x.arcTo(a, b, a + w, b, r); x.closePath(); }
+  function partir(x, t, max) { var o = [], l = ''; t.split(' ').forEach(function (p) { var k = l ? l + ' ' + p : p; if (x.measureText(k).width > max && l) { o.push(l); l = p; } else l = k; }); if (l) o.push(l); return o; }
+  function copiar(t, ok) {
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(function () { aviso(ok); }, function () { manual(t, ok); });
+    else manual(t, ok);
+  }
+  function manual(t, ok) { var a = document.createElement('textarea'); a.value = t; document.body.appendChild(a); a.select(); try { document.execCommand('copy'); aviso(ok); } catch (e) {} a.remove(); }
+  var tm; function aviso(t) { var el = $('toast'); el.textContent = t; el.classList.add('on'); clearTimeout(tm); tm = setTimeout(function () { el.classList.remove('on'); }, 1800); }
+
+  /* arranque: primero lo guardado, después el QR del enlace */
+  Promise.all(leerGuardadas().map(function (l) { return comprobar(l).then(function (n) { if (n) { abiertas[n] = true; llaves[n] = String(l).toUpperCase(); } }); }))
+    .then(function () { guardar(); pintar(); desdeHash(); });
+  addEventListener('hashchange', desdeHash);
+}
 </script>
 </body>
 </html>
