@@ -1,4 +1,7 @@
-006040# FIGURAS VENDIDAS DEL CATALOGO
+# FIGURAS VENDIDAS DEL CATALOGO
 # Escribe abajo el numero de cada figura vendida, uno por linea. Ejemplo: 001
 # Si gano boletos extra, agrega H (historia) o C (comentario). Ejemplo: 001 H C
+040
+031
+006
 
