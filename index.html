@@ -18,13 +18,13 @@
 <link rel="apple-touch-icon" href="icono.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#1D1C1F;--panel:#252427;--line:rgba(255,255,255,.09);--y:#FFC400;--t:#FFFFFF;--m:#B5B0AA;--bar:12px;
   --rojo:255,64,64;--verde:64,255,160}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{background-color:var(--bg);color:var(--t);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;
+body{background-color:var(--bg);color:var(--t);font:500 16px/1.6 Montserrat,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;
   background-image:radial-gradient(ellipse 75% 520px at 50% 240px,rgba(66,60,54,.6),transparent 75%),
   linear-gradient(rgba(255,255,255,.028) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.028) 1px,transparent 1px);
   background-size:auto,72px 72px,72px 72px}
@@ -36,11 +36,11 @@ button{font:inherit;color:inherit}
 .wrap{max-width:1180px;margin:0 auto;padding:0 24px 0 calc(var(--bar) + 24px)}
 .k{color:var(--y)}
 .eyebrow{font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--m)}
-h1,h2,h3{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:1}
-h2{font-size:clamp(34px,5vw,52px);margin:12px 0 10px;line-height:1.04}
+h1,h2,h3{font-family:Montserrat,sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.04}
+h2{font-size:clamp(31px,4.6vw,48px);margin:12px 0 10px;line-height:1.08}
 .rule{width:64px;height:4px;background:var(--y);margin:18px 0 22px}
 .lead{color:var(--m);max-width:660px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;font:600 15px Inter,sans-serif;text-decoration:none;cursor:pointer;border:2px solid var(--y);background:var(--y);color:#111;transition:transform .15s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;font:600 15px Montserrat,sans-serif;text-decoration:none;cursor:pointer;border:2px solid var(--y);background:var(--y);color:#111;transition:transform .15s}
 .btn:hover{transform:translateY(-1px)}
 .btn.out{background:transparent;color:var(--t);border-color:rgba(255,255,255,.7)}
 .btn.sm{min-height:38px;padding:0 16px;font-size:14px}
@@ -58,7 +58,7 @@ header{padding:18px 0}
 
 /* portada */
 .hero{padding:40px 0 56px}
-.hero h1{font-size:clamp(64px,11vw,138px);margin:14px 0 0}
+.hero h1{font-size:clamp(54px,9vw,112px);font-weight:900;margin:14px 0 0;line-height:.98}
 .hero p{font-size:18px;max-width:640px}
 .hero p + p{margin-top:8px;color:var(--m)}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;align-items:center}
@@ -67,7 +67,7 @@ header{padding:18px 0}
 /* progreso de la colección */
 .prog{margin-top:34px;max-width:640px;background:rgba(37,36,39,.92);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
 .prog-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
-.prog-top b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:30px;letter-spacing:.02em}
+.prog-top b{font-weight:800;font-size:25px;letter-spacing:-.01em}
 .prog-top span{color:var(--m);font-size:14px}
 .barra{height:12px;border-radius:999px;background:#151416;border:1px solid rgba(255,255,255,.08);margin-top:10px;overflow:hidden}
 .barra i{display:block;height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,rgba(var(--verde),.65),rgb(var(--verde)));box-shadow:0 0 14px rgba(var(--verde),.7);transition:width .8s cubic-bezier(.2,.8,.2,1)}
@@ -76,14 +76,14 @@ header{padding:18px 0}
 /* colección */
 .cathead{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
 .filters{display:flex;gap:8px}
-.filters button{min-height:38px;padding:0 16px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:transparent;color:var(--t);font:600 14px Inter,sans-serif;cursor:pointer}
+.filters button{min-height:38px;padding:0 16px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:transparent;color:var(--t);font:600 14px Montserrat,sans-serif;cursor:pointer}
 .filters button[aria-pressed="true"]{background:var(--t);color:#111;border-color:var(--t)}
 .coll{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:18px;margin-top:28px}
 .fig{position:relative;border:0;border-radius:16px;min-height:168px;padding:16px 16px 14px;text-align:left;cursor:pointer;overflow:hidden;display:flex;flex-direction:column;
   transition:transform .2s ease,box-shadow .2s ease}
 .fig:hover{transform:translateY(-3px)}
-.fig .no{font-family:Anton,Impact,sans-serif;font-size:44px;line-height:1}
-.fig .no em{font-style:normal;font-family:Inter,sans-serif;font-size:11px;font-weight:700;letter-spacing:.16em;margin-right:5px;vertical-align:top;position:relative;top:6px}
+.fig .no{font-weight:900;font-size:38px;line-height:1.1;letter-spacing:-.02em}
+.fig .no em{font-style:normal;font-family:Montserrat,sans-serif;font-size:11px;font-weight:700;letter-spacing:.16em;margin-right:5px;vertical-align:top;position:relative;top:6px}
 .fig .nm{font-weight:700;font-size:15px;line-height:1.3;margin-top:auto;padding-top:14px}
 .fig .ico{position:absolute;top:14px;right:14px;width:22px;height:22px}
 /* bloqueada: gris con sombras rojas */
@@ -98,24 +98,24 @@ header{padding:18px 0}
 .fig.open::before{content:"";position:absolute;inset:auto -20% -55% -20%;height:85%;background:radial-gradient(ellipse at center,rgba(var(--verde),.35),transparent 65%);pointer-events:none}
 .fig.open::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:45%;background:linear-gradient(105deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-12deg);animation:brillo 3.6s ease-in-out infinite}
 .fig.open .ico{color:#0a6b3f}
-.fig.open .code{display:inline-block;margin-top:8px;font:700 11px Inter,sans-serif;letter-spacing:.12em;background:rgba(6,60,34,.85);color:rgb(var(--verde));border-radius:6px;padding:4px 7px;width:max-content}
+.fig.open .code{display:inline-block;margin-top:8px;font:700 11px Montserrat,sans-serif;letter-spacing:.12em;background:rgba(6,60,34,.85);color:rgb(var(--verde));border-radius:6px;padding:4px 7px;width:max-content}
 @keyframes brillo{0%,55%{left:-60%}100%{left:130%}}
 
 /* registro y bases */
 .codes{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
-.codes span{font:700 15px Inter,sans-serif;letter-spacing:.06em;background:#141315;border:1px solid rgba(255,196,0,.45);color:var(--y);border-radius:8px;padding:7px 11px}
+.codes span{font:700 15px Montserrat,sans-serif;letter-spacing:.06em;background:#141315;border:1px solid rgba(255,196,0,.45);color:var(--y);border-radius:8px;padding:7px 11px}
 .empty{color:var(--m);margin-top:22px}
 .meta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:22px;color:var(--m);font-size:14px}
 .prizes{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px}
 .prize{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:26px}
 .chip{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;border:1px solid var(--y);color:var(--y);border-radius:999px;padding:5px 12px}
-.prize h3{font-size:clamp(34px,4vw,46px);margin:16px 0 10px}
+.prize h3{font-size:clamp(28px,3.4vw,38px);margin:16px 0 10px;line-height:1.1}
 .prize p{color:var(--m)}
 .when{margin-top:18px;padding-top:14px;border-top:1px solid var(--line);font-weight:600}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
 .step{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}
-.step .n{font-family:Anton,Impact,sans-serif;color:var(--y);font-size:44px;line-height:1}
-.step h3{font-family:Inter,sans-serif;font-weight:700;text-transform:none;font-size:18px;letter-spacing:0;margin:12px 0 6px;line-height:1.3}
+.step .n{font-weight:900;color:var(--y);font-size:38px;line-height:1.1;letter-spacing:-.02em}
+.step h3{font-weight:700;font-size:18px;letter-spacing:0;margin:12px 0 6px;line-height:1.3}
 .step p{color:var(--m);font-size:15px}
 .rules{margin-top:26px;columns:2;column-gap:44px}
 .rules li{break-inside:avoid;margin:0 0 14px 18px;color:#dcd8d3}
@@ -135,10 +135,10 @@ footer{padding:44px 0 90px;border-top:1px solid var(--line);color:var(--m);font-
 .vent.ok{box-shadow:0 0 0 1px rgba(var(--verde),.6),0 0 60px rgba(var(--verde),.25)}
 .vent.no{box-shadow:0 0 0 1px rgba(var(--rojo),.5),0 0 50px rgba(var(--rojo),.2)}
 .x{position:absolute;top:12px;right:12px;z-index:10;width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.2);background:#1a191c;cursor:pointer;font-size:20px;line-height:1}
-.ficha-no{font-family:Anton,Impact,sans-serif;font-size:96px;line-height:.95}
+.ficha-no{font-weight:900;font-size:84px;line-height:1;letter-spacing:-.03em}
 .vent.ok .ficha-no{color:rgb(var(--verde));text-shadow:0 0 24px rgba(var(--verde),.5)}
 .vent.no .ficha-no{color:#8f8c93}
-.ficha-code{display:inline-block;font:700 13px Inter,sans-serif;letter-spacing:.14em;color:rgb(var(--verde));border:1px solid rgba(var(--verde),.6);border-radius:8px;padding:5px 9px;margin-top:6px}
+.ficha-code{display:inline-block;font:700 13px Montserrat,sans-serif;letter-spacing:.14em;color:rgb(var(--verde));border:1px solid rgba(var(--verde),.6);border-radius:8px;padding:5px 9px;margin-top:6px}
 .ficha-nm{font-size:26px;font-weight:700;margin-top:10px;line-height:1.2}
 .ficha-txt{color:var(--m);margin-top:8px}
 .ficha-list{margin:16px 0 0 0;list-style:none;display:grid;gap:6px}
@@ -155,7 +155,7 @@ footer{padding:44px 0 90px;border-top:1px solid var(--line);color:var(--m);font-
 .cara{position:absolute;inset:0;border-radius:20px;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:20px;text-align:center}
 .cara.frente{background:linear-gradient(160deg,#3b3a3e,#232225);box-shadow:0 0 0 1px rgba(var(--rojo),.5),0 0 50px rgba(var(--rojo),.35)}
 .cara.atras{transform:rotateY(180deg);background:linear-gradient(155deg,#d3d7da,#8d9297 45%,#555a60);color:#0d1712;box-shadow:0 0 0 1px rgba(var(--verde),.8),0 0 70px rgba(var(--verde),.55)}
-.cara .big{font-family:Anton,Impact,sans-serif;font-size:84px;line-height:1}
+.cara .big{font-weight:900;font-size:74px;line-height:1.05;letter-spacing:-.03em}
 .cara.frente .big{color:#8f8c93}
 .candado{width:64px;height:64px;color:rgb(var(--rojo))}
 .candado .arco{transform-origin:70% 100%;transition:transform .4s ease}
@@ -166,8 +166,8 @@ footer{padding:44px 0 90px;border-top:1px solid var(--line);color:var(--m);font-
 .chispas i{position:absolute;left:50%;top:50%;width:8px;height:8px;border-radius:50%;background:rgb(var(--verde));box-shadow:0 0 12px rgb(var(--verde));opacity:0}
 .chispas.on i{animation:chispa .9s ease-out forwards}
 @keyframes chispa{0%{opacity:1;transform:translate(-50%,-50%) scale(1)}100%{opacity:0;transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) scale(.3)}}
-.titulo-ok{font-family:Anton,Impact,sans-serif;font-size:34px;text-transform:uppercase;text-align:center;margin-top:18px;line-height:1.05}
-.titulo-ok span{color:rgb(var(--verde))}
+.titulo-ok{font-weight:800;font-size:29px;letter-spacing:-.02em;text-align:center;margin-top:18px;line-height:1.12}
+.titulo-ok span{color:rgb(var(--verde));white-space:nowrap}
 .sub-ok{text-align:center;color:var(--m);margin-top:6px}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--t);color:#111;font-weight:600;border-radius:999px;padding:10px 18px;z-index:70;opacity:0;transition:opacity .2s;pointer-events:none}
 .toast.on{opacity:1}
@@ -186,13 +186,13 @@ footer{padding:44px 0 90px;border-top:1px solid var(--line);color:var(--m);font-
   .prizes,.steps{grid-template-columns:1fr}
   .coll{grid-template-columns:1fr 1fr;gap:12px}
   .fig{min-height:150px;padding:13px 13px 12px}
-  .fig .no{font-size:36px}
+  .fig .no{font-size:32px}
   .fig .nm{font-size:14px}
   .wa{display:flex}
   .hand{font-size:30px}
-  .titulo-ok{font-size:28px}
+  .titulo-ok{font-size:25px}
   .vent{padding:22px}
-  .ficha-no{font-size:80px}
+  .ficha-no{font-size:72px}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -207,7 +207,7 @@ footer{padding:44px 0 90px;border-top:1px solid var(--line);color:var(--m);font-
   <div class="wrap hdr">
     <a href="#inicio" aria-label="Corvus Collectibles, inicio"><img src="logo.png" alt="Corvus Collectibles" width="336" height="162"></a>
     <nav class="nav" aria-label="Secciones">
-      <a href="#coleccion">La colección</a><a href="#premios">Premios</a><a href="#como">Cómo funciona</a><a href="#registro">Boletos</a><a href="#bases">Bases</a>
+      <a href="catalogo.html">Catálogo</a><a href="#coleccion">La colección</a><a href="#premios">Premios</a><a href="#como">Cómo funciona</a><a href="#registro">Boletos</a><a href="#bases">Bases</a>
       <a class="btn sm" id="waTop" href="#" target="_blank" rel="noopener">WhatsApp</a>
     </nav>
   </div>
@@ -222,7 +222,7 @@ footer{padding:44px 0 90px;border-top:1px solid var(--line);color:var(--m);font-
       <p>40 figuras Dragon Ball Stars en caja, y cada una trae su QR. Escanéalo y desbloqueas tu figura: su código, su ficha y tu boleto para el sorteo de un Broly S.H. Figuarts.</p>
       <p>Las demás se quedan bloqueadas hasta que las consigas.</p>
       <div class="cta">
-        <a class="btn" href="#coleccion">Ver la colección</a>
+        <a class="btn" href="catalogo.html">Ver el catálogo</a>
         <a class="btn out" id="waHero" href="#" target="_blank" rel="noopener">Quiero una</a>
         <span class="hand">desde 400 LPs</span>
       </div>
@@ -256,13 +256,13 @@ footer{padding:44px 0 90px;border-top:1px solid var(--line);color:var(--m);font-
       <h2>Los <span class="k">premios</span></h2>
       <div class="prizes">
         <article class="prize">
-          <span class="chip">Premio mayor · para quien compra</span>
+          <span class="chip">Sorteo con tu compra</span>
           <h3>Broly <span class="k">S.H. Figuarts</span></h3>
           <p>Cada figura desbloqueada es un boleto con su código (por ejemplo, DBS-017). Entran todos los boletos registrados.</p>
           <div class="when"><span data-k="broly.dia"></span> · <span data-k="broly.hora"></span> · en vivo</div>
         </article>
         <article class="prize">
-          <span class="chip">Segundo premio · para quien nos sigue</span>
+          <span class="chip">Sorteo gratis</span>
           <h3>Esferas <span class="k">del Dragón</span></h3>
           <p>El set completo. No tienes que comprar: sigue a <a data-ig href="#" target="_blank" rel="noopener"></a>, dale like a la publicación del sorteo y comenta tu personaje favorito de Dragon Ball etiquetando a un amigo.</p>
           <div class="when"><span data-k="esferas.dia"></span> · <span data-k="esferas.hora"></span> · en vivo</div>
@@ -276,7 +276,7 @@ footer{padding:44px 0 90px;border-top:1px solid var(--line);color:var(--m);font-
       <div class="eyebrow">Para desbloquear y entrar al sorteo del Broly</div>
       <h2>Cómo <span class="k">funciona</span></h2>
       <div class="steps">
-        <div class="step"><div class="n">01</div><h3>Elige tu figura</h3><p>Las 40 tienen número. Pregunta por la tuya por WhatsApp.</p></div>
+        <div class="step"><div class="n">01</div><h3>Elige tu figura</h3><p>En el <a href="catalogo.html">catálogo</a>, las verdes están disponibles. Escríbenos por WhatsApp y dinos cuál quieres.</p></div>
         <div class="step"><div class="n">02</div><h3>Recíbela con su QR</h3><p>Entrega en Tegucigalpa o por courier a todo Honduras. El QR es único para tu figura.</p></div>
         <div class="step"><div class="n">03</div><h3>Escanéalo</h3><p>Tu figura se desbloquea en la colección con su código DBS y su ficha, y queda guardada en tu teléfono.</p></div>
         <div class="step"><div class="n">04</div><h3>Suma boletos</h3><p>Tu código es tu boleto. Ganas uno extra si reposteas tu figura en tu historia etiquetando a la tienda (-H) y otro si comentas tu código y tu personaje favorito en la publicación del sorteo (-C). Para los extra tienes que seguirnos en Instagram.</p></div>
@@ -515,7 +515,7 @@ function iniciar() {
 
   /* tarjeta para historia (1080 × 1920) */
   function tarjeta(f) {
-    var fuentes = ['400px Anton', '700 80px Inter', '600 40px Inter', '500 40px Inter', '600 90px Caveat'].map(function (x) { return document.fonts ? document.fonts.load(x) : null; });
+    var fuentes = ['900 90px Montserrat', '800 80px Montserrat', '700 80px Montserrat', '600 40px Montserrat', '500 40px Montserrat', '600 90px Caveat'].map(function (x) { return document.fonts ? document.fonts.load(x) : null; });
     Promise.all(fuentes).catch(function () {}).then(function () {
       var img = new Image(); img.onload = function () { dibujar(img); }; img.onerror = function () { dibujar(null); }; img.src = 'logo.png';
     });
@@ -527,27 +527,27 @@ function iniciar() {
       x.fillStyle = 'rgba(255,255,255,.035)'; for (var i = 72; i < W; i += 72) x.fillRect(i, 0, 2, H); for (var j = 72; j < H; j += 72) x.fillRect(0, j, W, 2);
       x.fillStyle = '#FFC400'; x.fillRect(0, 0, 40, H);
       if (logo) x.drawImage(logo, 110, 110, 420, 420 * logo.height / logo.width);
-      x.font = '92px Anton, Impact, sans-serif'; x.fillStyle = '#FFFFFF'; x.fillText('CORVUS ', 110, 490);
-      x.fillStyle = '#FFC400'; x.fillText('GIVEAWAY', 110 + x.measureText('CORVUS ').width, 490);
-      x.font = '600 36px Inter, sans-serif'; x.fillStyle = '#B5B0AA'; x.fillText(C.edicion, 112, 550);
+      x.font = '900 86px Montserrat, sans-serif'; x.fillStyle = '#FFFFFF'; x.fillText('Corvus ', 106, 486);
+      x.fillStyle = '#FFC400'; x.fillText('Giveaway', 106 + x.measureText('Corvus ').width, 486);
+      x.font = '600 36px Montserrat, sans-serif'; x.fillStyle = '#B5B0AA'; x.fillText(C.edicion, 112, 550);
       var cx = 110, cy = 600, cw = 860, ch = 860;
       var cg = x.createLinearGradient(cx, cy, cx + cw, cy + ch); cg.addColorStop(0, '#d3d7da'); cg.addColorStop(.45, '#8d9297'); cg.addColorStop(1, '#555a60');
       x.save(); x.shadowColor = 'rgba(64,255,160,.75)'; x.shadowBlur = 90; x.fillStyle = cg; redondo(x, cx, cy, cw, ch, 44); x.fill(); x.restore();
       x.strokeStyle = 'rgba(64,255,160,.9)'; x.lineWidth = 4; redondo(x, cx, cy, cw, ch, 44); x.stroke();
-      x.fillStyle = '#063d24'; x.font = '700 40px Inter, sans-serif'; if ('letterSpacing' in x) x.letterSpacing = '8px';
+      x.fillStyle = '#063d24'; x.font = '700 40px Montserrat, sans-serif'; if ('letterSpacing' in x) x.letterSpacing = '8px';
       x.fillText('DESBLOQUEADA', cx + 60, cy + 100); if ('letterSpacing' in x) x.letterSpacing = '0px';
-      x.fillStyle = '#0d1712'; x.font = '330px Anton, Impact, sans-serif'; x.fillText(f.n, cx + 50, cy + 450);
+      x.fillStyle = '#0d1712'; x.font = '900 330px Montserrat, sans-serif'; x.fillText(f.n, cx + 40, cy + 430);
       x.fillStyle = 'rgba(6,61,36,.9)'; redondo(x, cx + 60, cy + 500, 300, 74, 14); x.fill();
-      x.fillStyle = '#40FFA0'; x.font = '700 40px Inter, sans-serif'; x.fillText(codigo(f.n), cx + 86, cy + 552);
-      x.fillStyle = '#0d1712'; x.font = '800 66px Inter, sans-serif'; var y = cy + 680;
+      x.fillStyle = '#40FFA0'; x.font = '700 40px Montserrat, sans-serif'; x.fillText(codigo(f.n), cx + 86, cy + 552);
+      x.fillStyle = '#0d1712'; x.font = '800 66px Montserrat, sans-serif'; var y = cy + 680;
       partir(x, f.nombre, cw - 120).forEach(function (l) { x.fillText(l, cx + 60, y); y += 78; });
       x.save(); x.translate(1000, 590); x.rotate(-0.07); x.font = '600 80px Caveat, cursive'; x.fillStyle = '#FFC400'; x.textAlign = 'right'; x.fillText('ya es mía', 0, 0); x.restore(); x.textAlign = 'left';
-      x.font = '700 50px Inter, sans-serif'; x.fillStyle = '#FFFFFF'; x.fillText('Mi boleto para el sorteo', 110, 1570);
+      x.font = '700 50px Montserrat, sans-serif'; x.fillStyle = '#FFFFFF'; x.fillText('Mi boleto para el sorteo', 110, 1570);
       x.fillText('del Broly S.H. Figuarts', 110, 1632);
       var bw = 640, bh = 156, bx = W - bw, by = H - 230; x.fillStyle = '#FFC400'; x.beginPath();
       x.moveTo(bx + 36, by); x.lineTo(bx + bw, by); x.lineTo(bx + bw, by + bh); x.lineTo(bx, by + bh); x.lineTo(bx, by + 36); x.quadraticCurveTo(bx, by, bx + 36, by); x.fill();
-      x.fillStyle = '#111010'; x.textAlign = 'center'; x.font = '700 44px Inter, sans-serif'; x.fillText(ig, bx + bw / 2, by + 70);
-      x.font = '500 30px Inter, sans-serif'; x.fillText(C.web, bx + bw / 2, by + 118); x.textAlign = 'left';
+      x.fillStyle = '#111010'; x.textAlign = 'center'; x.font = '700 44px Montserrat, sans-serif'; x.fillText(ig, bx + bw / 2, by + 70);
+      x.font = '500 30px Montserrat, sans-serif'; x.fillText(C.web, bx + bw / 2, by + 118); x.textAlign = 'left';
       var url; try { url = cv.toDataURL('image/png'); } catch (e) { aviso('Tómale captura a tu ficha'); return; }
       abrir('<p class="ficha-txt" id="ventT" style="margin:0 0 12px">Mantén presionada la imagen para guardarla, o toca Descargar. Súbela a tu historia y etiqueta a la tienda.</p>' +
         '<img class="img-hist" alt="Tu tarjeta de ' + esc(f.nombre) + '" src="' + url + '"><div class="cta" style="justify-content:center"><a class="btn verde sm" download="' + codigo(f.n) + '.png" href="' + url + '">Descargar</a></div>', 'ok');

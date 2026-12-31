@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catálogo · Corvus Giveaway, Edición Dragon Ball Stars</title>
+<meta name="description" content="Las 40 figuras Dragon Ball Stars en caja, con su precio. En verde, las disponibles. Cada una trae su boleto para el sorteo de un Broly S.H. Figuarts.">
+<meta property="og:title" content="Catálogo · Corvus Giveaway">
+<meta property="og:description" content="40 figuras Dragon Ball Stars en caja. En verde, las disponibles.">
+<meta property="og:image" content="https://corvuscollectibles.com/og.png">
+<meta property="og:url" content="https://corvuscollectibles.com/catalogo">
+<meta name="theme-color" content="#1D1C1F">
+<link rel="icon" type="image/png" href="icono-64.png">
+<link rel="apple-touch-icon" href="icono.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1D1C1F;--panel:#252427;--line:rgba(255,255,255,.09);--y:#FFC400;--t:#FFF;--m:#B5B0AA;--bar:12px;--verde:64,255,160}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background-color:var(--bg);color:var(--t);font:500 16px/1.6 Montserrat,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;
+ background-image:linear-gradient(rgba(255,255,255,.028) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.028) 1px,transparent 1px);background-size:72px 72px}
+body::before{content:"";position:fixed;top:0;bottom:0;left:0;width:var(--bar);background:var(--y);z-index:40}
+a{color:inherit}img{max-width:100%;display:block}button{font:inherit;color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px 0 calc(var(--bar) + 20px)}
+.k{color:var(--y)}
+h1,h2,h3{font-family:Montserrat,sans-serif;font-weight:800;line-height:1.08;letter-spacing:-.02em}
+header{padding:18px 0}.hdr{display:flex;align-items:center;justify-content:space-between;gap:16px}.hdr img{height:54px;width:auto}
+.nav{display:flex;align-items:center;gap:22px;font-size:14px;font-weight:500}.nav a{text-decoration:none;color:var(--m)}.nav a:hover{color:var(--t)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:999px;font:600 15px Montserrat,sans-serif;text-decoration:none;cursor:pointer;border:2px solid var(--y);background:var(--y);color:#111}
+.nav a.btn{min-height:40px;padding:0 16px;color:#111}
+.btn.out{background:transparent;color:var(--t);border-color:rgba(255,255,255,.7)}
+.btn:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+.top{padding:22px 0 26px}.top h1{font-size:clamp(44px,8vw,76px);font-weight:900}
+.top p{max-width:640px;margin-top:12px;font-size:17px}
+.ley{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:18px;font-weight:600;font-size:15px}
+.ley span{display:flex;align-items:center;gap:9px}.ley i{width:16px;height:16px;border-radius:5px}
+.ley .v{background:rgb(var(--verde))}.ley .g{background:#6D6A70}
+.filt{display:flex;gap:8px;margin-top:20px}
+.filt button{min-height:44px;padding:0 18px;border-radius:999px;border:2px solid rgba(255,255,255,.28);background:none;font-weight:600;font-size:15px;cursor:pointer}
+.filt button[aria-pressed=true]{background:var(--y);border-color:var(--y);color:#111}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px;padding-bottom:64px}
+.fig{display:flex;flex-direction:column;background:var(--panel);border-radius:16px;overflow:hidden;border:2px solid rgba(var(--verde),.75);box-shadow:0 0 26px rgba(var(--verde),.16)}
+.foto{position:relative;aspect-ratio:4/5;background:linear-gradient(155deg,#d3d7da,#8d9297 45%,#555a60);display:grid;place-items:center;overflow:hidden}
+.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.foto b{font-weight:900;font-size:clamp(52px,7vw,80px);line-height:1;letter-spacing:-.03em;color:#0d1712}
+.foto span{position:absolute;left:10px;top:10px;background:rgba(6,60,34,.92);color:rgb(var(--verde));font-weight:700;font-size:13px;letter-spacing:.06em;border-radius:8px;padding:4px 9px}
+.inf{display:flex;flex-direction:column;flex:1;padding:14px 14px 16px}
+.inf h3{font-weight:700;font-size:16px;line-height:1.3;letter-spacing:0}
+.pre{font-weight:800;font-size:23px;line-height:1.15;letter-spacing:-.01em;margin-top:6px}.pre small{font-weight:600;font-size:14px;letter-spacing:0;color:var(--m);margin-left:5px}
+.est{font-size:14px;font-weight:600;color:rgb(var(--verde));margin:4px 0 12px}
+.inf .btn{margin-top:auto;background:rgb(var(--verde));border-color:rgb(var(--verde));color:#06281a}
+.fig.no{border-color:rgba(255,255,255,.14);box-shadow:none}
+.fig.no .foto{filter:grayscale(1) brightness(.62)}.fig.no .foto span{background:#3a383d;color:#cfcbd3}
+.fig.no h3,.fig.no .pre{color:#8f8b94}.fig.no .est{color:#8f8b94;margin-bottom:0}
+.pasos{background:rgba(17,16,16,.86);border-block:1px solid var(--line);padding:56px 0}
+.pasos h2{font-size:clamp(30px,4.6vw,46px)}
+.dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;margin-top:26px}
+.caja{background:var(--panel);border-radius:18px;padding:26px 24px}
+.chip{display:inline-block;font-weight:700;font-size:14px;border-radius:999px;padding:5px 14px;background:#F4F1EC;color:#111}
+.chip.y{background:var(--y);color:#111}
+.caja h3{font-size:27px;margin:14px 0 6px}.caja .cuando{color:var(--m);font-weight:600}.cuando::first-letter{text-transform:uppercase}
+.caja ol{list-style:none;margin-top:16px;display:grid;gap:12px}
+.caja li{display:grid;grid-template-columns:38px 1fr;gap:12px;align-items:center;font-size:17px;font-weight:500}
+.caja li i{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--y);color:#111;font:800 18px/1 Montserrat,sans-serif;font-style:normal}
+.mas{margin-top:16px;color:var(--m);font-size:15px}
+.vacio{color:var(--m);padding:30px 0 60px}
+footer{padding:44px 0 90px;border-top:1px solid var(--line);color:var(--m);font-size:14px}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+.foot img{height:46px;width:auto}
+.foot nav{display:flex;gap:18px;flex-wrap:wrap}
+.fine{margin-top:22px;font-size:12px;line-height:1.6;max-width:880px}
+@media(max-width:760px){.nav a:not(.btn){display:none}}
+@media(max-width:520px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.inf{padding:12px}.inf h3{font-size:15px}.btn{padding:0 12px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap hdr">
+ <a href="./" aria-label="Corvus Collectibles, inicio"><img src="logo.png" alt="Corvus Collectibles" width="336" height="162"></a>
+ <nav class="nav" aria-label="Secciones"><a href="./">Inicio</a><a href="#pasos">Cómo participar</a><a href="./#bases">Bases</a><a class="btn" id="waTop" href="#" target="_blank" rel="noopener">WhatsApp</a></nav>
+</div></header>
+<main>
+ <section class="top"><div class="wrap">
+  <h1>Catálogo</h1>
+  <p>Elige tu figura y escríbenos por WhatsApp. Cada una trae tu boleto para el sorteo de un Broly S.H. Figuarts, y también hay un sorteo gratis. <a class="k" href="#pasos">Cómo participar</a></p>
+  <div class="ley"><span><i class="v"></i>Disponible</span><span><i class="g"></i>Ya tiene dueño</span></div>
+  <div class="filt"><button type="button" data-f="todas" aria-pressed="true">Todas</button><button type="button" data-f="libres" aria-pressed="false">Disponibles</button></div>
+ </div></section>
+ <div class="wrap"><div class="grid" id="grid"></div></div>
+ <section class="pasos" id="pasos"><div class="wrap">
+  <h2>Dos sorteos, <span class="k">uno es gratis</span></h2>
+  <div class="dos">
+   <div class="caja"><span class="chip">Sorteo gratis</span><h3>Esferas del Dragón</h3><p class="cuando"><span data-k="esferas.dia"></span>, <span data-k="esferas.hora"></span>, en vivo por Instagram</p>
+    <ol><li><i>1</i><span>Síguenos en Instagram: <a data-ig href="#" target="_blank" rel="noopener"></a></span></li><li><i>2</i><span>Dale like a la publicación del sorteo</span></li><li><i>3</i><span>Comenta tu personaje favorito y etiqueta a un amigo</span></li></ol></div>
+   <div class="caja"><span class="chip y">Sorteo con tu compra</span><h3>Broly S.H. Figuarts</h3><p class="cuando"><span data-k="broly.dia"></span>, <span data-k="broly.hora"></span>, en vivo por Instagram</p>
+    <ol><li><i>1</i><span>Elige una figura en verde</span></li><li><i>2</i><span>Escríbenos por WhatsApp y cómprala</span></li><li><i>3</i><span>Escanea el QR de la caja: ese es tu boleto</span></li></ol>
+    <p class="mas">¿Quieres 2 boletos más? Repostea tu figura en tu historia etiquetándonos, y comenta tu código en la publicación del sorteo.</p></div>
+  </div>
+  <p class="mas" style="margin-top:22px">Delivery en Tegucigalpa: 60 LPs. Envío nacional por Forza: 95 LPs. <a href="./#bases">Bases completas</a></p>
+ </div></section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <img src="logo.png" alt="Corvus Collectibles" width="336" height="162">
+      <nav aria-label="Contacto"><a id="waFoot" href="#" target="_blank" rel="noopener">WhatsApp</a><a data-ig href="#" target="_blank" rel="noopener"></a><span>Tegucigalpa, Honduras</span></nav>
+    </div>
+    <p class="fine">Dragon Ball, Dragon Stars y S.H. Figuarts son marcas de sus respectivos dueños. Corvus Collectibles es una tienda independiente y no está afiliada a ellos. Las fichas describen lo que trae la línea de fábrica. Tu colección se guarda en este teléfono: si cambias de teléfono, vuelve a escanear el QR de tu figura. © Corvus Collectibles.</p>
+  </div>
+</footer>
+<script>
+(function () {
+  var s = document.createElement('script'); s.src = 'registro.js?t=' + Date.now(); s.onload = iniciar;
+  s.onerror = function () { document.getElementById('grid').innerHTML = '<p class="vacio">No se pudo cargar el catálogo. Recarga la página.</p>'; };
+  document.head.appendChild(s);
+})();
+function iniciar() {
+  var C = window.CAMPANA, P = window.PRECIOS || {}, G = document.getElementById('grid'), V = {};
+  var pad = function (n) { return ('00' + n).slice(-3); };
+  (window.VENDIDAS || []).forEach(function (n) { var m = String(n).match(/(\d{1,3})\s*$/); if (m) V[pad(m[1])] = true; });
+  var wa = function (t) { return 'https://wa.me/' + C.whatsapp + '?text=' + encodeURIComponent(t); };
+  document.getElementById('waTop').href = document.getElementById('waFoot').href = wa('Hola, vi el catálogo del ' + C.nombre + ' y quiero una figura.');
+  document.querySelectorAll('[data-ig]').forEach(function (a) { a.href = 'https://instagram.com/' + C.instagram; a.textContent = '@' + C.instagram; });
+  document.querySelectorAll('[data-k]').forEach(function (e) { var r = e.getAttribute('data-k').split('.'); e.textContent = C[r[0]][r[1]]; });
+  window.FIGURAS.forEach(function (f) {
+    var n = f[0], nom = f[1], no = !!V[n], a = document.createElement('article'); a.className = 'fig' + (no ? ' no' : ''); a.id = 'dbs-' + n;
+    var foto = document.createElement('div'); foto.className = 'foto';
+    var img = new Image(); img.loading = 'lazy'; img.alt = nom + ', Dragon Ball Stars en caja'; img.src = 'foto-' + n + '.jpg';
+    img.onerror = function () { img.remove(); };
+    var num = document.createElement('b'); num.textContent = n; num.setAttribute('aria-hidden', 'true');
+    var cod = document.createElement('span'); cod.textContent = 'DBS-' + n; foto.append(num, img, cod);
+    var inf = document.createElement('div'); inf.className = 'inf';
+    var h = document.createElement('h3'); h.textContent = nom;
+    var p = document.createElement('p'); p.className = 'pre'; p.textContent = (P[n] || 0).toLocaleString('en-US'); var sm = document.createElement('small'); sm.textContent = 'LPs'; p.append(sm);
+    var e = document.createElement('p'); e.className = 'est'; e.textContent = no ? 'Ya tiene dueño' : 'Disponible'; inf.append(h, p, e);
+    if (!no) { var l = document.createElement('a'); l.className = 'btn'; l.target = '_blank'; l.rel = 'noopener'; l.textContent = 'La quiero'; l.href = wa('Hola, quiero la DBS-' + n + ' ' + nom + ' del ' + C.nombre + ' (' + P[n] + ' LPs).'); l.setAttribute('aria-label', 'La quiero: ' + nom); inf.append(l); }
+    a.append(foto, inf); G.append(a);
+  });
+  document.querySelectorAll('.filt button').forEach(function (b) { b.addEventListener('click', function () {
+    var libres = b.dataset.f === 'libres';
+    document.querySelectorAll('.filt button').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+    G.querySelectorAll('.fig').forEach(function (a) { a.hidden = libres && a.classList.contains('no'); a.style.display = a.hidden ? 'none' : ''; });
+  }); });
+}
+</script>
+</body>
+</html>

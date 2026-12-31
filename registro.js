@@ -5,7 +5,8 @@
 
    FIGURAS  → [número, nombre, sobre el personaje, huella del QR]. La huella
               no revela el código del QR: sin la caja no se desbloquea nada.
-   VENDIDAS → números que ya tienen dueño. Cada uno es un boleto (DBS-017).
+   VENDIDAS → números que ya tienen dueño. Cada uno es un boleto (DBS-017)
+              y en el catálogo sale en gris.
    EXTRAS   → boletos extra: "DBS-017-H" (repost de la figura en su historia
               etiquetando la tienda) o "DBS-017-C" (comentario con su código y
               su personaje favorito). Solo si siguen la cuenta en Instagram.
@@ -18,7 +19,7 @@ window.CAMPANA = {
   instagram: "corvuscollectibleshn",
   whatsapp: "50497740728",
   web: "corvuscollectibles.com",
-  actualizado: "30/12/2026",
+  actualizado: "31/12/2026",
   ficha: ["Dragon Stars de Bandai", "17 cm (6.5 pulgadas)", "Más de 16 puntos de articulación", "Manos intercambiables", "En caja"],
   esferas: { dia: "domingo 10 de enero", hora: "8:00 p.m.", cierre: "sábado 9 de enero a las 11:59 p.m." },
   broly:   { dia: "domingo 24 de enero", hora: "8:00 p.m.", corte: "las 6:00 p.m. de ese domingo" }
@@ -28,7 +29,7 @@ window.FIGURAS = [
   ["001", "Krillin", "El mejor amigo de Goku desde que entrenaron juntos con el Maestro Roshi.", "18b9a7717029b02e0cc46fafa28f6581fee561d4c838806e5a256541b42a806c"],
   ["002", "Vegeta Super Saiyajin Blue", "El príncipe de los Saiyajin con el ki de un dios: Super Saiyajin Blue.", "a0c39e53aac64f552e1d5758139ae241186898e832b8eb854e9e67b4497f6496"],
   ["003", "Goku Super Saiyajin Blue", "Goku con el ki divino del Super Saiyajin Blue, de Dragon Ball Super.", "5608307e33ba0185305fbc270b82d36f95789a40db655ce937d4418fe24246c2"],
-  ["004", "Vegeta Super Saiyajin", "Vegeta en Super Saiyajin: el orgullo del príncipe hecho poder.", "068b3b44b2a57ae551eeb4e3fa06d37be8872be4243b32c84505c4ebd1ded5a4"],
+  ["004", "Vegeta (Dragon Ball Super)", "El príncipe de los Saiyajin con su armadura de Dragon Ball Super.", "068b3b44b2a57ae551eeb4e3fa06d37be8872be4243b32c84505c4ebd1ded5a4"],
   ["005", "Beerus", "El Dios de la Destrucción del Universo 7, fan de la buena comida.", "a4ca3aad3fceff6aeb0485fbb86af4fb012d728a6bfed687d1c9b2dc13e6a081"],
   ["006", "Piccolo con capa", "El namekiano que entrenó a Gohan, con su capa y su turbante.", "c1643d67e0f6fa3e0b6b0d282fce9c617a889a5a3c32ac0843c509c8735ea6f8"],
   ["007", "Maestro Roshi", "El Maestro de las Tortugas, creador del Kamehameha.", "b218653aa23598c9096d9383cb10be5daf8882f1a7b8eb1d80d7c8e8af563020"],
@@ -66,6 +67,11 @@ window.FIGURAS = [
   ["039", "Gohan adulto Super Saiyajin", "Gohan adulto en Super Saiyajin.", "9d09e80af22534e0441ac5910a0d94a757bfe4a211e8a225eb4c5bf7d2ddaed7"],
   ["040", "Super Baby 2", "Baby, el parásito tsufur, dentro del cuerpo de Vegeta en Dragon Ball GT.", "1d78ae93e0c3943835ff0611dfb50c99546343c1c131554c7876f29680266dd6"]
 ];
+
+/* Precio de cada figura en lempiras. Lo usa el catálogo. */
+window.PRECIOS = {
+  "001": 400, "002": 450, "003": 450, "004": 450, "005": 450, "006": 450, "007": 550, "008": 450, "009": 400, "010": 600, "011": 600, "012": 600, "013": 650, "014": 600, "015": 600, "016": 600, "017": 600, "018": 600, "019": 600, "020": 600, "021": 600, "022": 600, "023": 550, "024": 600, "025": 600, "026": 550, "027": 550, "028": 450, "029": 550, "030": 550, "031": 550, "032": 550, "033": 600, "034": 550, "035": 550, "036": 550, "037": 550, "038": 550, "039": 550, "040": 600
+};
 
 window.VENDIDAS = [
 ];
