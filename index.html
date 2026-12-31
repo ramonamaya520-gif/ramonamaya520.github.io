@@ -338,7 +338,7 @@ footer{padding:44px 0 90px;border-top:1px solid var(--line);color:var(--m);font-
 (function () {
   var s = document.createElement('script');
   s.src = 'registro.js?t=' + Date.now();
-  s.onload = function () { iniciar(); };
+  s.onload = function () { conVendidas(iniciar); };
   s.onerror = function () { document.getElementById('coll').innerHTML = '<p class="empty">No se pudo cargar la colección. Recarga la página.</p>'; };
   document.head.appendChild(s);
 })();
@@ -374,6 +374,19 @@ function sha256(texto) {
   return Promise.resolve(sha256Js(texto));
 }
 
+/* vendidas.txt: el número de cada figura vendida, uno por línea. "001 H C" suma los boletos extra. */
+function conVendidas(listo) {
+  var ya = false, fin = function () { if (!ya) { ya = true; listo(); } };
+  setTimeout(fin, 6000); if (!window.fetch) return fin();
+  fetch('vendidas.txt?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.text() : ''; }).then(function (t) {
+    if (ya) return; var V = window.VENDIDAS = (window.VENDIDAS || []).slice(), E = window.EXTRAS = (window.EXTRAS || []).slice();
+    t.split(/\r?\n/).forEach(function (l) {
+      l = l.split('#')[0].toUpperCase().trim(); if (!l) return;
+      var L = /^(DBS|[\d\s,;.\-HCY])+$/.test(l) ? l.match(/\d{1,3}(?:[\s\-]*[HC](?![A-Z]))*/g) : (l.match(/^(?:DBS-?)?\d{1,3}/) || []).map(function (x) { return x.replace(/\D/g, ''); });
+      (L || []).forEach(function (x) { var n = ('00' + parseInt(x, 10)).slice(-3); V.push(n); (x.match(/[HC]/g) || []).forEach(function (k) { E.push('DBS-' + n + '-' + k); }); });
+    });
+  }).catch(function () {}).then(fin);
+}
 function iniciar() {
   var C = window.CAMPANA, $ = function (id) { return document.getElementById(id); };
   var pad = function (n) { return String(parseInt(n, 10)).padStart(3, '0'); };
